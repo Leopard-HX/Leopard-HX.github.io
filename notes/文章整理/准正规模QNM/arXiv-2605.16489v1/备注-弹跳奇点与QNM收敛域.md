@@ -27,12 +27,12 @@ folder: "文章整理/准正规模QNM/arXiv-2605.16489v1"
 
 ## 核心结果（带出处）
 
-1. **主结论**：QNM 求和 (1) 的收敛域，由 complex $t$ 平面上的 **bouncing singularities** (8)(9) 决定，而不是由任何真实时空点决定。§I 末、§IV。
+1. **主结论**：QNM 求和 (1) 的收敛域，由 complex $t$ 平面上的 **bouncing singularities** (8)(9) 决定，而不是由任何真实时空点决定。§I 末、§IV。收敛域的三种表述见 **Q3**。
    - $r_*'>C$ → 由 future bouncing singularity (8)；$r_*'<C$ → 由 past bouncing singularity (9)。§I。
    - 这些 singularity 落在 $X=e^{-\frac{2\pi}{\beta}t}$ 平面的 $X<0$ 半轴（即 complex $t$），离 $X=0$ 最近。§IV，FIG. 3。
    - 投回真实时空（$X>0$）给出收敛条件 (36)：$t-t'>\max\{|r_*-r_*'|,\ |r_*+r_*'-2C|\}$，第二项就是 lightcone 在 $r^\text{bounce}$ 处的"反射"。
 2. **$r^\text{bounce}$ 的几何地位**：$r^\text{bounce}=2M(1+W_0(1/e))$（(2)）等价于 $r^\text{bounce}_*=C$（(4)），在 Kruskal 坐标下正是黑洞 singularity (6) $UV=e^{C/2M}$ 的原点反射 (7) $UV=-e^{C/2M}$。§I。
-3. **bouncing geodesics 的存在性**：径向 spacelike geodesic 的 turning point $r_{\min}=2M/(1+E^2)$（(20)），$E\to\infty$ 时趋于 0（(21)）；两个分支各变 null（$u$ 或 $v$ 为常数，(24)），在 $r=0$ 处折返。§III，FIG. 2。
+3. **bouncing geodesics 的存在性**：径向 spacelike geodesic 的 turning point $r_{\min}=2M/(1+E^2)$（(20)），$E\to\infty$ 时趋于 0（(21)）；两个分支各变 null（$u$ 或 $v$ 为常数，(24)），在 $r=0$ 处折返。§III，FIG. 2。该极限曲线的含意见 **Q2**。
 4. **QNM 求和的对数分支点**：高 overtone $\omega_n\sim-i\frac{2\pi}{\beta}n$（(25)）；求和 (37) 在 $X=-e^{-\frac{2\pi}{\beta}(t'+r_*'+r_*-2C)}$ 有 log singularity，与 (8)/(34) 吻合。与 [Berti:2006wq] 的 residue $\sim1/n$、[Andersson:1996cm] 的 $B_n$ 符号交替一致。§IV。
 5. **Matsubara 模的环状收敛域**：$\widetilde G_R=\widetilde G_++\widetilde G_-$（(45)），$\widetilde G_+$ 贡献 $k\ge0$、在 UHP 闭合得 $X^{-1}$ 的 Taylor 级数；$\widetilde G_-$ 贡献 $k\le0$、在 LHP 闭合得 $X$ 的 Taylor 级数；合起来是 Laurent 级数 → annulus。内半径 = past bouncing singularity (9)（由 (53) 的对数点给出）；外半径 = ingoing lightcone singularity（由 (57)）。§V。
 6. **可推广性**：Pöschl-Teller 的同款结果见 [Arnaudo:2025uos] §IIB（$\beta=2\pi$）；[Pereniguez:2026avs] 建立在 [Mukkamala:2024dxf] 上，暗示 scalar 型引力扰动也被覆盖；RN 因 singularity 为 timelike，判据可能不同。§VI。
@@ -71,19 +71,9 @@ folder: "文章整理/准正规模QNM/arXiv-2605.16489v1"
 
 ## 问答记录
 
-**问答索引**：Q1 = 拉取 + 全文翻译（元信息与主线复述）；Q2 = 「从 singularity 上弹回来的 null geodesic」究竟指什么（展开 Q1 中首次出现的 bouncing singularity 说法）；Q3 = 「收敛域」到底指什么、三层含义如何等价（展开 Q1/Q2 反复出现的「收敛域 / 收敛圆盘」）。
-
-### Q1（2026-11-17）拉取本文并翻译成"讲人话"的中文
-
-- **问题**：拉取 *Bouncing singularities in Schwarzschild: a geometric origin of the QNM convergence region*（arXiv:2605.16489）到工作区，并做中文翻译（口语化，专业名词不译）。
-- **解答**：已完成。
-  - PDF（v2）+ LaTeXML HTML（v2）+ 三张插图（PNG，`Figs/`）已存入本目录；HTML 内相对路径已改写为 `arxiv.org` 绝对地址。
-  - 全文译文见 `译文-弹跳奇点与QNM收敛域.md`：开头有「0 先讲人话」三段式总结 + 全文逻辑链表格 + 术语速查表；正文公式编号与原文 (1)–(57) 一一对应。
-  - 译文主线复述：QNM 求和 (1) 的收敛半径由 complex $X=e^{-\frac{2\pi}{\beta}t}$ 平面上离 $X=0$ 最近的 singularity 定；最近的是 $X<0$ 处的 **bouncing singularity** (8)(9)，其成因是 null geodesic 从黑洞 singularity 弹回（§III 的 bouncing geodesics，(17)–(24)；「弹」具体指什么？见 Q2）；投回真实时空即得收敛条件 (36)，边界正是从 $r^\text{bounce}_*=C$ 散射的 null ray，(2)/(4)。Matsubara 模求和的环状收敛域由 (9) 与 ingoing lightcone singularity 夹出（§V）。以上分别见原文 §I、§III、§IV、§V。
-
 ### Q2（2026-11-17）什么叫「从黑洞 singularity 上弹回来的 null geodesic」
 
-- **本条定位**：这是 **Q1 解答末段**中「成因是 null geodesic 从黑洞 singularity 弹回」的展开。
+- **本条定位**：展开正文「核心结果」第 3 点中 spacelike geodesic 的类光极限。
 - **问题**：什么叫从黑洞 singularity 上弹回来的 null geodesic？
 - **解答**：
   1. **先纠正一句话**：单条的 null geodesic 不会弹。径向 null ray 满足 $\mathrm{d}t/\mathrm{d}r=\pm1/f(r)$（(23)），符号沿程不变 → 没有 turning point；撞到 $r=0$（真正的 curvature singularity，affine parameter 有限）就直接终结，不可能"穿过去再出来"。
@@ -98,7 +88,7 @@ folder: "文章整理/准正规模QNM/arXiv-2605.16489v1"
 
 ### Q3（2026-11-17）「收敛域」是什么意思
 
-- **本条定位**：展开 **Q1 主线**与 **Q2 第 6 点**里反复出现的「收敛域 / 收敛圆盘」。
+- **本条定位**：展开正文「核心结果」第 1 点与 **Q2 第 6 点**里反复出现的「收敛域 / 收敛圆盘」。
 - **问题**：收敛域是什么意思？
 - **解答**：
   1. **字面**：一个级数在哪些参数取值上"加得完"（部分和收敛到有限值）。这里的参数是 $t-t'$（固定 $s,\ell,m$ 与 $r,r'$ 之后）。「收敛域」= 使 (1) 收敛的那些 $(t,t',r,r')$ 的集合。
