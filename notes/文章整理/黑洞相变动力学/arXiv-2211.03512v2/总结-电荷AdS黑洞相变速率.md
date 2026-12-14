@@ -1840,7 +1840,7 @@ $$
 #### 2. 为什么可以丢掉 $\mathrm dQ$：$Q$ 是这个系综的固定参数
 
 1. **系综设定**：原文出发点是 "a canonical ensemble composed of a large number of states (on-shell black hole states and off-shell other unknown states)"（第 31 条）——正则系综即**固定 $Q$、固定 $P$**，离壳自由度只有 $r_h$（等价地 $S$、$x$）一个。
-2. **积分是单参数族**：$f=\int(T_h-T)\,\mathrm dS$（式(7)）沿 $r_h$ 积分，$Q,P$ 全程取定值，$T$ 也是常数（第 35 条），所以才能拆成 $\int T_h\,\mathrm dS-\int T\,\mathrm dS=M-TS$（积分过程见 `arXiv-2111.05856v1/备注-热势与Fokker-Planck方程.md` 第 4 节）。
+2. **积分是单参数族**：$f=\int(T_h-T)\,\mathrm dS$（式(7)）沿 $r_h$ 积分，$Q,P$ 全程取定值，$T$ 也是常数（第 35 条），所以才能拆成 $\int T_h\,\mathrm dS-\int T\,\mathrm dS=M-TS$（积分过程见 [热势与 Fokker–Planck 方程的备注](/notes/文章整理/FP方程与热势/arXiv-2111.05856v1/备注-热势与Fokker-Planck方程/)中问答 Q1 的第 4 节）。
 3. **$\int T_h\,\mathrm dS=M$ 本身也要求固定 $Q,P$**：$M(S,Q,P)=\frac{r_h}{2}+\frac{4\pi P r_h^3}{3}+\frac{Q^2}{2r_h}$ 的全微分是
 
    $$

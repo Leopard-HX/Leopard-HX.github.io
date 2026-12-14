@@ -6,7 +6,7 @@
 # jekyll-titles-from-headings，所以没有 front matter 的 .md 也会被渲染成页面 ——
 # 不需要生成 front matter。这个脚本只处理 Jekyll 管不了的两件事：
 #
-#   1. [[双向链接]]、[[目标|别名]]、[[目标#标题]]、![[附件]]  →  标准 Markdown 链接
+#   1. [[双向链接]]、[[目标|别名]]、[[目标#标题]]、[[#标题|别名]]、![[附件]]  →  标准 Markdown 链接
 #   2. 正文开头的第一个 H1  →  front matter 的 title（否则会和版面标题重复显示）；
 #      完全没有标题的笔记就用文件名当 title
 #   3. PDF 相关：
@@ -223,16 +223,29 @@ find "$root" -type f -name '*.md' -print0 | while IFS= read -r -d '' file; do
       default_pdf_height = 620
     }
 
+    # 第一次读文件时记录标题行，支持先引用、后出现的标题。同名标题取第一处。
+    NR == FNR {
+      if ($0 ~ /^[ \t]*(```|~~~)/) infence = !infence
+      if (!infence && $0 ~ /^#+[ \t]+/) {
+        name = $0
+        sub(/^#+[ \t]+/, "", name)
+        sub(/[ \t]+#*[ \t]*$/, "", name)
+        if (!(name in heading_line)) heading_line[name] = FNR
+      }
+      next
+    }
+
+    FNR == 1 { infence = 0 }
     {
       # 围栏代码块内部一个字都不改（笔记里有 ``` 包起来的 shell / gitattributes 片段，
       # 里面出现 *[[...]]* 或 x.pdf 都是示例代码，改了会把示例改坏）
       if ($0 ~ /^[ \t]*(```|~~~)/) {
         infence = !infence
-        converted[NR] = $0
+        converted[FNR] = $0
         next
       }
       if (infence) {
-        converted[NR] = $0
+        converted[FNR] = $0
         next
       }
 
@@ -263,6 +276,20 @@ find "$root" -type f -name '*.md' -print0 | while IFS= read -r -d '' file; do
         gsub(/^[ \t]+|[ \t]+$/, "", target)
         gsub(/^[ \t]+|[ \t]+$/, "", alias)
         gsub(/^[ \t]+|[ \t]+$/, "", heading)
+
+        # 为被引用的标题补一个独立锚点，保留 Jekyll 原有的标题 ID 和旧链接。
+        if (target == "" && heading != "") {
+          label = (alias != "" ? alias : heading)
+          if (heading in heading_line) {
+            dest = heading_line[heading]
+            anchor[dest] = "obsidian-heading-" dest
+            out = out "[" label "](#" anchor[dest] ")"
+          } else {
+            missing++
+            out = out label
+          }
+          continue
+        }
 
         u = site_url(target)
         if (u == "") {
@@ -301,17 +328,17 @@ find "$root" -type f -name '*.md' -print0 | while IFS= read -r -d '' file; do
           out = out (embed && is_file ? "!" : "") "[" label "](" u ")"
         }
       }
-      converted[NR] = math_block(link_pdf_codes(rewrite_rel_paths(out line)))
+      converted[FNR] = math_block(link_pdf_codes(rewrite_rel_paths(out line)))
       next
     }
 
     END {
       start = 0
-      for (i = 1; i <= NR; i++) {
+      for (i = 1; i <= FNR; i++) {
         if (converted[i] ~ /[^ \t]/) { start = i; break }
       }
 
-      has_fm = (NR > 0 && converted[1] == "---")
+      has_fm = (FNR > 0 && converted[1] == "---")
       folder_line = "folder: \"" yaml_escape(folder) "\""
       strip_h1 = 0
       if (!has_fm) {
@@ -332,14 +359,15 @@ find "$root" -type f -name '*.md' -print0 | while IFS= read -r -d '' file; do
         # 已经有 front matter：只在缺 folder 键时往里面补一行，其余原样保留
         close_fm = 0
         has_folder_key = 0
-        for (i = 2; i <= NR; i++) {
+        for (i = 2; i <= FNR; i++) {
           if (converted[i] == "---") { close_fm = i; break }
           if (converted[i] ~ /^[ \t]*folder[ \t]*:/) has_folder_key = 1
         }
         if (close_fm > 0 && !has_folder_key) insert_at = close_fm
       }
 
-      for (i = 1; i <= NR; i++) {
+      for (i = 1; i <= FNR; i++) {
+        if (i in anchor) print "<div id=\"" anchor[i] "\"></div>\n"
         if (strip_h1 && i == start) continue
         if (strip_h1 && i < start && converted[i] ~ /^[ \t]*$/) continue
         if (insert_at > 0 && i == insert_at) print folder_line
@@ -350,7 +378,7 @@ find "$root" -type f -name '*.md' -print0 | while IFS= read -r -d '' file; do
         printf "  ! %s: %d 个链接找不到目标,已退化成纯文本\n", FILENAME, missing > "/dev/stderr"
       }
     }
-  ' "$file" > "$file.tmp"
+  ' "$file" "$file" > "$file.tmp"
 
   # ---- 3. 第二遍：给「独立的 $$ 行」在成对块的外侧补空行。
   # 笔记里常见「正文紧接着 $$、甚至两个 $$ 块背靠背」的写法，kramdown 会把它

@@ -2,7 +2,7 @@
  "counts": {
   "topics": 6,
   "papers": 30,
-  "notes": 57
+  "notes": 56
  },
  "cross": [
   {
@@ -248,7 +248,7 @@
      "disp": "1102.4014",
      "ver": "v2",
      "title": "综述（工具书）",
-     "en": "",
+     "en": "Quasinormal modes of black holes: from astrophysics to string theory",
      "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1102.4014v2/1102.4014v2.pdf",
      "main_pdf": true,
      "ext": false,
@@ -692,7 +692,7 @@
     "title": "黑洞相变动力学",
     "k": "黑洞相变动力学 黑洞相变速率、平均首通时间、自由能景观和系综平均研究，并保存腔壁热力学的独立推导与计算。 总览 Overview"
    },
-   "n_notes": 15,
+   "n_notes": 14,
    "n_papers": 6,
    "n_standalone": 4,
    "n_attach": 27,
@@ -854,19 +854,13 @@
      "ver": "v1",
      "title": "黑洞热势与 Fokker–Planck 方程",
      "en": "Fokker-Planck equation for black holes in thermal potential",
-     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
-     "main_pdf": false,
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/2111.05856v1.pdf",
+     "main_pdf": true,
      "ext": false,
-     "full": "备注：黑洞热势与 Fokker–Planck 方程",
-     "links": [
-      {
-       "label": "Notes",
-       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
-       "full": "备注：黑洞热势与 Fokker–Planck 方程"
-      }
-     ],
+     "full": "PDF",
+     "links": [],
      "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/2111.05856v1.pdf",
-     "k": "2111.05856 2111.05856 2111.05856v1 备注 Notes 备注：黑洞热势与 Fokker–Planck 方程 备注-热势与Fokker-Planck方程"
+     "k": "2111.05856 2111.05856 2111.05856v1"
     }
    ],
    "attach": [

@@ -271,6 +271,11 @@ defaults:
       # 笔记所属的子文件夹，由 scripts/convert-wikilinks.sh 写入；
       # 这里给个默认值兜底，保证索引页分组时不会遇到 nil
       folder: ""
+  # 合并两份 2111.05856 的备注后，旧书签指向 FP 主题下维护的笔记。
+  - scope:
+      path: "notes/文章整理/FP方程与热势/arXiv-2111.05856v1/备注-热势与Fokker-Planck方程.md"
+    values:
+      redirect_from: "/notes/文章整理/黑洞相变动力学/arXiv-2111.05856v1/备注-热势与Fokker-Planck方程/"
   # _teaching
   - scope:
       path: ""

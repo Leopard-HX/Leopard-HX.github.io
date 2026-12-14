@@ -157,6 +157,7 @@ folder: "文章整理/QNM与黑洞热力学"
 
 ### 2.10 `arXiv-1102.4014v2` — 综述（工具书）
 
+- **标题**：Quasinormal modes of black holes: from astrophysics to string theory
 - **Konoplya & Zhidenko, Rev. Mod. Phys. 83, 793 (2011)**。49 页。摄动方程解耦、各种数值/解析算法、late-time tails、**AdS/CFT 对 QNM 的解释**、全息超导体。做数值时查方法用，不当"热点文献"读。
 
 ### 2.11 `arXiv-1712.01545v2` — 大质量引力中的小／大黑洞相变

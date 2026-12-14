@@ -31,7 +31,7 @@ $$
 
 | 目录 | 文献 | 版本 | 分类 | 备注 |
 | --- | --- | --- | --- | --- |
-| `arXiv-2111.05856v1/` | Z.-M. Xu, *Fokker-Planck equation for black holes in thermal potential*, Phys. Rev. D **104** (2021) 104022 | v1（2021-11-10） | gr-qc; hep-th | `备注-热势与Fokker-Planck方程.md` |
+| `arXiv-2111.05856v1/` | Z.-M. Xu, *Fokker-Planck equation for black holes in thermal potential*, Phys. Rev. D **104** (2021) 104022 | v1（2021-11-10） | gr-qc; hep-th | [备注](/notes/文章整理/FP方程与热势/arXiv-2111.05856v1/备注-热势与Fokker-Planck方程/) |
 | `arXiv-2506.04643v1/` | O. Sharma, A. Shukla, *Analysis of the Fokker-Planck Equation in Schwarzschild Spacetime: A Supersymmetric Connection* | v1（2025-06-05） | hep-th; quant-ph | `备注-超对称等谱形变.md` |
 
 两篇的**关系有文献自身写明**：2506.04643 的参考文献 **[40]** 就是 2111.05856（Xu 2021）。2506 的出发点是 [40] 的结论（Schwarzschild 热势等价于量子谐振子、能级正比于系综温度），在此之上叠加 SUSY QM 的等谱形变。
@@ -81,7 +81,7 @@ FP方程与热势/
 - 两篇 PDF / HTML 均已下载；HTML 的相对资源路径已改写为 arXiv 绝对地址。
 - 2111.05856 已有全文中文译文：`arXiv-2111.05856v1/译文-热势与Fokker-Planck方程.md`（公式编号与原文 (1)–(28) 一致；术语按"专有名词/方程名/on-shell 等保留英文"处理）。
 - 2506.04643 已有全文中文译文：`arXiv-2506.04643v1/译文-超对称等谱形变.md`（公式编号与原文 (1)–(24) 一致；图 1 的 (a)(b)(c) 三子图内嵌在正文讨论处）。
-- 2111.05856 在 `黑洞相变动力学/arXiv-2111.05856v1/` 另有一份（作为 2211.03512 的参考文献 [40]）。本目录这一份是为了让本主题自洽；**后续修改只改本目录这一份**。
+- 2111.05856 是 2211.03512 的参考文献 [40]。两个主题共用本目录的 [备注-热势与Fokker-Planck方程](/notes/文章整理/FP方程与热势/arXiv-2111.05856v1/备注-热势与Fokker-Planck方程/)，`黑洞相变动力学/arXiv-2111.05856v1/` 保留原文 PDF 和 HTML 供引用。
 - 具体计算任务：见第五节（2026-11-09 修订）。
 
 ## 五、计算任务：Charged AdS 热势的薛定谔方程
