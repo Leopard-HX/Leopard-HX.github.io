@@ -1,0 +1,15 @@
+{% comment %}
+  /notes/ 索引页里的一组笔记（_pages/notes.html 调用）。
+  传入：include.notes —— 笔记数组；元素要么是一条笔记，要么是 {group, notes}（同一子文件夹里两篇以上）
+{% endcomment %}<ul class="ni-list">
+  {% for e in include.notes %}
+    {% if e.group %}
+      <li class="ni-subgroup">
+        <p class="ni-sub"><i class="fas fa-folder" aria-hidden="true"></i>{{ e.group | escape }}</p>
+        <ul class="ni-list">{% for n in e.notes %}{% include notes-index-row.html n=n %}{% endfor %}</ul>
+      </li>
+    {% else %}
+      {% include notes-index-row.html n=e %}
+    {% endif %}
+  {% endfor %}
+</ul>

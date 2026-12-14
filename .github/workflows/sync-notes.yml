@@ -15,6 +15,7 @@ on:
     # 改了同步脚本或本工作流时顺手跑一次，方便验证
     paths:
       - "scripts/convert-wikilinks.sh"
+      - "scripts/build-notes-index.py"
       - ".github/workflows/sync-notes.yml"
 
 # 同一时间只跑一个同步任务；不打断进行中的任务，避免提交到一半
@@ -68,12 +69,17 @@ jobs:
       - name: Convert Obsidian syntax
         run: bash scripts/convert-wikilinks.sh notes
 
+      - name: Build notes index
+        # 给 /notes/ 索引页生成数据（_data/notes_index.json）：主题、论文行、类型标签、英文题名。
+        # --vault：从 vault 里论文目录的 LaTeXML HTML 补英文题名（HTML 本身不发布到站点，只在这里读）。
+        run: python3 scripts/build-notes-index.py --notes notes --vault .vault --out _data/notes_index.json
+
       - name: Commit and push if anything changed
         run: |
           set -euo pipefail
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A notes
+          git add -A notes _data/notes_index.json
           if git diff --cached --quiet; then
             echo "笔记没有变化，跳过提交（也就不会触发重建）"
             exit 0

@@ -3,7 +3,7 @@ layout: archive
 title: "Notes"
 permalink: /notes/
 author_profile: true
-pdf_links: true      # 让 _includes/head.html 给本页也加载 assets/js/pdf-notes.js（给 PDF 链接补「新标签打开 / 下载」）
+notes_index: true    # 让 _includes/head.html 给本页加载 assets/js/notes-index.js（搜索、主题跳转、记住展开状态）
 ---
 
 {% include base_path %}
@@ -12,195 +12,144 @@ pdf_links: true      # 让 _includes/head.html 给本页也加载 assets/js/pdf-
   Working notes, written in Obsidian and synced here automatically from
   <a href="https://github.com/Leopard-HX/obsidian-vault">obsidian-vault</a>
   (only the <code>Notes/</code> folder is published).
-  Click a folder to expand it.
+  Search, or click a topic to expand it.
 </p>
 
-{% assign notes = site.pages | where: "is_note", true | sort: "url" %}
+{% comment %}
+  数据来自 _data/notes_index.json（scripts/build-notes-index.py 在同步笔记时生成），
+  可选配置来自 _data/notes_folders.yml（主题顺序、显示名、简介、论文题名覆盖）。
+  交互（搜索、主题跳转、记住展开状态）在 assets/js/notes-index.js；没有 JS 时目录照常可用。
+{% endcomment %}
+{% assign idx = site.data.notes_index %}
+{% assign cfg = site.data.notes_folders %}
 
-{% comment %} ---------- ① 把 notes/ 下的 PDF 也整理成一份索引 ----------
-  PDF 是静态文件（site.static_files），不是 page，没有 folder 字段，
-  所以这里预先算好每个 PDF 所在的文件夹，拼成 "folder§文件名§URL" 的条目串，
-  再用 "|" 串起来存成一个字符串（Liquid 没有数组 push，只能这么干），
-  下面各处 split: "|" 之后复用。 {% endcomment %}
-{% assign pdf_index = "" %}
-{% for f in site.static_files %}
-  {% assign f_ext = f.extname | downcase %}
-  {% if f_ext != ".pdf" %}{% continue %}{% endif %}
-  {% unless f.path contains "/notes/" %}{% continue %}{% endunless %}
-  {% assign f_rel = f.path | remove_first: "/notes/" %}
-  {% assign f_parts = f_rel | split: "/" %}
-  {% assign f_upto = f_parts.size | minus: 2 %}
-  {% assign f_folder = "" %}
-  {% if f_upto >= 0 %}
-    {% for i in (0..f_upto) %}
-      {% assign f_folder = f_folder | append: "/" | append: f_parts[i] %}
-    {% endfor %}
-    {% assign f_folder = f_folder | remove_first: "/" %}
-  {% endif %}
-  {% assign pdf_index = pdf_index | append: f_folder | append: "§" | append: f.name | append: "§" | append: f.path | append: "|" %}
-{% endfor %}
-{% assign pdfs = pdf_index | split: "|" %}
-
-{% if notes.size == 0 %}
+{% if idx == nil or idx.counts.notes == 0 %}
   <p><em>No notes yet.</em></p>
 {% else %}
-  <div class="note-index">
 
-    {% comment %} ---------- ② 根目录下的笔记（folder 为空）：直接平铺 ---------- {% endcomment %}
-    {% assign root_notes = notes | where: "folder", "" %}
-    {% if root_notes.size > 0 %}
-      <ul class="note-list note-list--root">
-        {% for note in root_notes %}
-          <li class="note-list__item">
-            <a class="note-list__link" href="{{ base_path }}{{ note.url }}">
-              <i class="fas fa-fw fa-file-lines" aria-hidden="true"></i>{{ note.title | default: note.name | remove: ".md" }}
-            </a>
-          </li>
+  {% comment %} 主题顺序：先按 notes_folders.yml 的 topic_order，没列出的按文件夹名排在后面。
+    Liquid 没有数组 push，所以先拼成「§」分隔的字符串再 split。 {% endcomment %}
+  {% assign all_dirs = idx.topics | map: "dir" %}
+  {% capture ordered_str %}{% for d in cfg.topic_order %}{% if all_dirs contains d %}{{ d }}§{% endif %}{% endfor %}{% for d in all_dirs %}{% unless cfg.topic_order contains d %}{{ d }}§{% endunless %}{% endfor %}{% endcapture %}
+  {% assign ordered = ordered_str | split: "§" %}
+
+  <div class="ni" data-ni>
+    <div class="ni-toolbar">
+      <div class="ni-search">
+        <i class="ni-search__icon fas fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="ni-q" type="search" placeholder="Search titles, arXiv IDs, keywords" autocomplete="off" spellcheck="false" aria-label="Search notes" aria-describedby="ni-status" aria-keyshortcuts="/">
+        <kbd class="ni-search__key" aria-hidden="true">/</kbd>
+        <button type="button" class="ni-search__clear" aria-label="Clear search" hidden><i class="fas fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <nav class="ni-topics" aria-label="Topics">
+        {% for d in ordered %}
+          {% if d == "" %}{% continue %}{% endif %}
+          {% assign t = idx.topics | where: "dir", d | first %}
+          {% assign tm = cfg.topics[d] %}
+          <a class="ni-chip" href="#t-{{ d | escape }}">{{ tm.label | default: t.name | escape }}<span class="ni-chip__n">{{ t.n_notes }}</span></a>
         {% endfor %}
-      </ul>
+      </nav>
+    </div>
+
+    <div class="ni-statusbar">
+      <p id="ni-status" class="ni-status" aria-live="polite">{{ idx.counts.topics }} topic{% if idx.counts.topics != 1 %}s{% endif %} · {{ idx.counts.papers }} paper{% if idx.counts.papers != 1 %}s{% endif %} · {{ idx.counts.notes }} note{% if idx.counts.notes != 1 %}s{% endif %}</p>
+      <div class="ni-bulk"><button type="button" data-ni-expand>Expand all</button><button type="button" data-ni-collapse>Collapse all</button></div>
+    </div>
+    <p class="ni-notice"><i class="fas fa-circle-info" aria-hidden="true"></i>Includes AI-generated content. Check the original papers before citing.</p>
+
+    {% if idx.cross.size > 0 %}
+      <section class="ni-cross" data-ni-block data-k="">
+        <ul class="ni-list">{% for n in idx.cross %}{% include notes-index-row.html n=n hint="Cross-topic" %}{% endfor %}</ul>
+      </section>
     {% endif %}
-    {% include notes-pdf-list.html pdfs=pdfs folder="" %}
 
-    {% comment %} ---------- ③ 收集所有顶级文件夹名 ----------
-      folder 由 scripts/convert-wikilinks.sh 写进 front matter，形如
-      "文章整理/arXiv-2607.03749v2"，所以取第一段作为顶级文件夹。
-      Liquid 没有数组去重，用「|名字|」拼成一串再 split 的老办法去重。
-      PDF 也可能单独撑起一个文件夹（例如 参考论文/ 里只有 PDF），所以两边都要收。 {% endcomment %}
-    {% assign bucket_raw = "" %}
-    {% for note in notes %}
-      {% assign f = note.folder | default: "" %}
-      {% if f == "" %}{% continue %}{% endif %}
-      {% assign t = f | split: "/" | first %}
-      {% assign probe = "|" | append: t | append: "|" %}
-      {% unless bucket_raw contains probe %}
-        {% assign bucket_raw = bucket_raw | append: probe %}
-      {% endunless %}
-    {% endfor %}
-    {% for e in pdfs %}
-      {% if e == "" %}{% continue %}{% endif %}
-      {% assign e_folder = e | split: "§" | first %}
-      {% if e_folder == "" %}{% continue %}{% endif %}
-      {% assign t = e_folder | split: "/" | first %}
-      {% assign probe = "|" | append: t | append: "|" %}
-      {% unless bucket_raw contains probe %}
-        {% assign bucket_raw = bucket_raw | append: probe %}
-      {% endunless %}
-    {% endfor %}
-    {% assign top_names = bucket_raw | split: "|" | sort %}
-
-    {% comment %} ---------- ④ 每个顶级文件夹一个可折叠区块（默认收起） ---------- {% endcomment %}
-    {% for top in top_names %}
-      {% if top == "" %}{% continue %}{% endif %}
-
-      {% comment %} 统计该顶级文件夹下的笔记总数，并收集其下所有 folder 值（含自身） {% endcomment %}
-      {% assign sub_raw = "" %}
-      {% assign total = 0 %}
-      {% for note in notes %}
-        {% assign f = note.folder | default: "" %}
-        {% if f == "" %}{% continue %}{% endif %}
-        {% assign t = f | split: "/" | first %}
-        {% if t != top %}{% continue %}{% endif %}
-        {% assign total = total | plus: 1 %}
-        {% assign probe = "|" | append: f | append: "|" %}
-        {% unless sub_raw contains probe %}
-          {% assign sub_raw = sub_raw | append: probe %}
-        {% endunless %}
-      {% endfor %}
-
-      {% comment %} PDF 侧：把「只放 PDF 的子文件夹」也收进来，并把 PDF 计入总数。
-        remove_first 匹配不上时会原样返回，所以 e_rest != e_folder 就等价于
-        「e_folder 以 top/ 开头」（比 contains 的子串判断可靠）。 {% endcomment %}
-      {% assign top_pfx = top | append: "/" %}
-      {% assign top_pdf_hits = "" %}
-      {% for e in pdfs %}
-        {% if e == "" %}{% continue %}{% endif %}
-        {% assign e_folder = e | split: "§" | first %}
-        {% assign e_rest = e_folder | remove_first: top_pfx %}
-        {% if e_folder != top and e_rest == e_folder %}{% continue %}{% endif %}
-        {% assign top_pdf_hits = top_pdf_hits | append: "x" %}
-        {% if e_folder != top %}
-          {% assign probe = "|" | append: e_folder | append: "|" %}
-          {% unless sub_raw contains probe %}
-            {% assign sub_raw = sub_raw | append: probe %}
-          {% endunless %}
-        {% endif %}
-      {% endfor %}
-      {% assign total = total | plus: top_pdf_hits.size %}
-
-      {% assign sub_folders = sub_raw | split: "|" | sort %}
-      {% assign direct = notes | where: "folder", top %}
-      {% assign top_meta = site.data.notes_folders[top] %}
-
-      <details class="note-folder">
-        <summary class="note-folder__summary">
-          <i class="note-folder__chevron fas fa-fw fa-chevron-right" aria-hidden="true"></i>
-          <i class="fas fa-fw fa-folder" aria-hidden="true"></i>
-          <span class="note-folder__name">{{ top_meta.label | default: top }}</span>
-          <span class="note-folder__count">{{ total }}</span>
-        </summary>
-
-        <div class="note-folder__body">
-          {% comment %} 直接放在这一层的笔记 {% endcomment %}
-          {% if direct.size > 0 %}
-            <ul class="note-list">
-              {% for note in direct %}
-                <li class="note-list__item">
-                  <a class="note-list__link" href="{{ base_path }}{{ note.url }}">
-                    <i class="fas fa-fw fa-file-lines" aria-hidden="true"></i>{{ note.title | default: note.name | remove: ".md" }}
-                  </a>
-                </li>
-              {% endfor %}
-            </ul>
-          {% endif %}
-
-          {% comment %} 直接放在这一层的 PDF {% endcomment %}
-          {% include notes-pdf-list.html pdfs=pdfs folder=top %}
-
-          {% comment %} 下一级文件夹，再套一层可折叠区块。
-            显示名：arXiv-2607.03749v2 → 2607.03749（去掉 arXiv- 前缀和 v1/v2 版本号），
-            用 contains "arXiv-" 作保护，非 arXiv 目录名（比如 vibecoding经验）不会被误切。
-            显示名和关键词备注都可以在 _data/notes_folders.yml 里覆盖 / 补充。 {% endcomment %}
-          {% for sub in sub_folders %}
-            {% if sub == "" or sub == top %}{% continue %}{% endif %}
-            {% assign items = notes | where: "folder", sub %}
-            {% assign sub_meta = site.data.notes_folders[sub] %}
-            {% assign sub_label = sub | remove_first: top | remove_first: "/" %}
-            {% if sub_label contains "arXiv-" %}
-              {% assign sub_label = sub_label | remove_first: "arXiv-" | split: "v" | first %}
+    {% for d in ordered %}
+      {% if d == "" %}{% continue %}{% endif %}
+      {% assign t = idx.topics | where: "dir", d | first %}
+      {% assign tm = cfg.topics[d] %}
+      {% assign t_name = tm.label | default: t.name %}
+      {% assign t_desc = tm.desc | default: t.desc %}
+      <section class="ni-topic" id="t-{{ d | escape }}" data-ni-block data-ni-topic data-k="{{ t_name | escape }} {{ d | escape }}">
+        <details>
+          <summary class="ni-topic__head">
+            <i class="ni-chev fas fa-chevron-right" aria-hidden="true"></i>
+            <h2 class="ni-topic__name" data-hl-topic>{{ t_name | escape }}</h2>
+            <span class="ni-topic__meta">{% if t.n_papers > 0 %}{{ t.n_papers }} paper{% if t.n_papers != 1 %}s{% endif %} · {% endif %}{{ t.n_notes }} note{% if t.n_notes != 1 %}s{% endif %}</span>
+            {% if t_desc != "" %}<span class="ni-topic__desc">{{ t_desc | escape }}</span>{% endif %}
+          </summary>
+          <div class="ni-topic__body">
+            {% if t.overview %}
+              <div class="ni-topic__intro" data-ni-item data-k="{{ t.overview.k | escape }}">
+                <a class="ni-overview" data-ni-primary href="{{ base_path }}{{ t.overview.url }}" title="{{ t.overview.title | escape }}">Read overview <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
             {% endif %}
-            {% assign sub_label = sub_meta.label | default: sub_label %}
-            {% comment %} 这一层的 PDF 条数（并进徽标里，不然只有 PDF 的文件夹会显示 0） {% endcomment %}
-            {% assign sub_pdf_hits = "" %}
-            {% for e in pdfs %}
-              {% if e == "" %}{% continue %}{% endif %}
-              {% assign e_folder = e | split: "§" | first %}
-              {% if e_folder == sub %}{% assign sub_pdf_hits = sub_pdf_hits | append: "x" %}{% endif %}
-            {% endfor %}
-            <details class="note-subfolder">
-              <summary class="note-subfolder__summary">
-                <i class="note-folder__chevron fas fa-fw fa-chevron-right" aria-hidden="true"></i>
-                <i class="fas fa-fw fa-folder" aria-hidden="true"></i>
-                <span class="note-subfolder__name">{{ sub_label }}</span>
-                {% if sub_meta.note %}<span class="note-subfolder__keywords">{{ sub_meta.note }}</span>{% endif %}
-                <span class="note-folder__count">{{ items.size | plus: sub_pdf_hits.size }}</span>
-              </summary>
-              {% if items.size > 0 %}
-                <ul class="note-list">
-                  {% for note in items %}
-                    <li class="note-list__item">
-                      <a class="note-list__link" href="{{ base_path }}{{ note.url }}">
-                        <i class="fas fa-fw fa-file-lines" aria-hidden="true"></i>{{ note.title | default: note.name | remove: ".md" }}
+
+            {% if t.notes.size > 0 %}
+              <div class="ni-group" data-ni-group>
+                <h3 class="ni-group__label">Topic notes <span class="ni-group__n">{{ t.n_standalone }}</span></h3>
+                {% include notes-index-notes.html notes=t.notes %}
+              </div>
+            {% endif %}
+
+            {% if t.papers.size > 0 %}
+              <div class="ni-group" data-ni-group>
+                <h3 class="ni-group__label">Papers <span class="ni-group__n">{{ t.papers.size }}</span></h3>
+                <ul class="ni-list" style="--ni-idw: {{ t.idw }}em">
+                  {% for p in t.papers %}
+                    {% assign pm = cfg.papers[p.disp] %}
+                    {% assign p_title = pm.title | default: p.title %}
+                    {% assign p_en = pm.en | default: p.en %}
+                    <li class="ni-paper" data-ni-item data-k="{{ p.k | escape }}">
+                      <a class="ni-paper__id" href="https://arxiv.org/abs/{{ p.disp }}{{ p.ver }}" target="_blank" rel="noopener" title="arXiv:{{ p.disp }}{{ p.ver }} · open on arXiv" data-hl>{{ p.disp }}</a>
+                      <a class="ni-paper__main" data-ni-primary href="{% unless p.ext %}{{ base_path }}{% endunless %}{{ p.url }}"{% if p.main_pdf or p.ext %} target="_blank" rel="noopener"{% endif %} title="{{ p.full | escape }}">
+                        <span class="ni-paper__title" data-hl>{{ p_title | escape }}</span>
+                        {% if p_en != "" %}<span class="ni-paper__en" data-hl title="{{ p_en | escape }}">{{ p_en | escape }}</span>{% endif %}
                       </a>
+                      <span class="ni-paper__links">
+                        {% for l in p.links %}<a class="ni-kind" href="{{ base_path }}{{ l.url }}" title="{{ l.full | escape }}">{{ l.label | escape }}</a>{% endfor %}
+                        {% if p.pdf != "" %}<a class="ni-kind ni-kind--pdf" href="{{ base_path }}{{ p.pdf }}" target="_blank" rel="noopener" title="Paper PDF (copy on this site)">PDF</a>{% endif %}
+                      </span>
                     </li>
                   {% endfor %}
                 </ul>
-              {% endif %}
-              {% include notes-pdf-list.html pdfs=pdfs folder=sub %}
-            </details>
-          {% endfor %}
-        </div>
-      </details>
+              </div>
+            {% endif %}
+
+            {% if t.attach.size > 0 %}
+              <details class="ni-attach">
+                <summary><i class="ni-chev fas fa-chevron-right" aria-hidden="true"></i>Attachments · {{ t.n_attach }} PDF{% if t.n_attach != 1 %}s{% endif %} (figures, references…)</summary>
+                <div class="ni-attach__groups">
+                  {% for g in t.attach %}
+                    <div class="ni-attach__group" data-ni-item data-k="{{ g.k | escape }}">
+                      <span class="ni-attach__name" data-hl>{{ g.label | escape }}</span>
+                      {% for f in g.files %}<a data-ni-primary href="{{ base_path }}{{ f.url }}" target="_blank" rel="noopener" data-hl>{{ f.name | escape }}</a> {% endfor %}
+                    </div>
+                  {% endfor %}
+                </div>
+              </details>
+            {% endif %}
+          </div>
+        </details>
+      </section>
     {% endfor %}
 
+    {% if idx.other.n_notes > 0 %}
+      <section class="ni-topic ni-topic--misc" id="t-other" data-ni-block data-ni-topic data-k="Other">
+        <details>
+          <summary class="ni-topic__head">
+            <i class="ni-chev fas fa-chevron-right" aria-hidden="true"></i>
+            <h2 class="ni-topic__name" data-hl-topic>Other</h2>
+            <span class="ni-topic__meta">{{ idx.other.n_notes }} note{% if idx.other.n_notes != 1 %}s{% endif %}</span>
+          </summary>
+          <div class="ni-topic__body">
+            <div class="ni-group" data-ni-group>
+              {% include notes-index-notes.html notes=idx.other.notes %}
+            </div>
+          </div>
+        </details>
+      </section>
+    {% endif %}
+
+    <p class="ni-empty" hidden>No matching notes. Try an arXiv ID, an English title, or a shorter keyword.</p>
   </div>
 {% endif %}

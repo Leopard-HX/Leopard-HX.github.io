@@ -1,200 +1,758 @@
 /* ==========================================================================
-   NOTES
-   由 obsidian-vault 同步过来的笔记索引页（_pages/notes.html）
+   NOTES INDEX（/notes/，_pages/notes.html）
 
-   文件夹用原生 <details>/<summary> 实现：默认全部收起，点标题才展开，
-   不依赖 JavaScript。
+   结构：搜索框 + 主题标签（吸顶，贴在固定的 masthead 下面）
+         → 每个主题一个 <details>（默认收起，标题行带一句简介）
+         → 主题笔记 / 论文行（编号 | 中文短题 + 英文原题 | 文档标签）/ 附件（默认收起）。
+   交互在 assets/js/notes-index.js；没有 JS 时搜索框和「Expand all」隐藏，其余照常。
+
+   配色：只用两套皮肤已有的 CSS 变量，外加几个本页 token（浅色写在 .ni 上，
+   深色写在 html[data-theme="dark"] .ni 上）。两套皮肤下文字对比度都 ≥ 4.5:1，
+   实测最低约 5.2:1（次要文字落在悬停底色上）。
+   强调色用 --global-text-color-light：浅色皮肤是深青 #004965，深色皮肤是浅青 #80d6da。
+
+   注意：GitHub Pages 用的是老版 Ruby Sass，这里不要用 color-mix() / min() / max() 这类新函数。
    ========================================================================== */
 
-.note-index {
+.ni {
+  --ni-muted: #565e69;                  /* 次要文字，对 #eee 约 5.6:1 */
+  --ni-line: rgba(34, 40, 49, 0.12);
+  --ni-line-strong: rgba(34, 40, 49, 0.26);
+  --ni-hover: rgba(0, 146, 202, 0.08);
+  --ni-mark: rgba(0, 146, 202, 0.22);
+  --ni-ring: rgba(0, 146, 202, 0.28);
+  --ni-focus: #0092ca;
+  --ni-surface: #f8f8f8;
+  --ni-pdf: #a3312c;                    /* 和 PDF 卡片同一个压暗的红 */
+
+  margin-top: 0.4em;
   margin-bottom: 2em;
+  /* 站点字体栈 + 中文无衬线：不写的话，没有默认中文黑体的系统会回退到宋体/楷体 */
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
+
+  [hidden] {
+    display: none !important;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li,
+  p {
+    margin: 0;
+  }
+
+  /* 主题自带的 a:focus 是橙色粗框；这里换成主色细框，且只在键盘聚焦时出现 */
+  a:focus:not(:focus-visible),
+  summary:focus:not(:focus-visible),
+  button:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  a:focus-visible,
+  summary:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--ni-focus);
+    outline-offset: 1px;
+    border-radius: $border-radius;
+  }
+
+  mark {
+    padding: 0 0.05em;
+    border-radius: 2px;
+    background: var(--ni-mark);
+    color: inherit;
+  }
 }
 
-/* 笔记链接列表：根目录、文件夹内、子文件夹内共用 */
-.note-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+html[data-theme="dark"] .ni {
+  --ni-muted: #a9b0ba;
+  --ni-line: rgba(234, 234, 234, 0.12);
+  --ni-line-strong: rgba(234, 234, 234, 0.24);
+  --ni-hover: rgba(0, 173, 181, 0.13);
+  --ni-mark: rgba(0, 173, 181, 0.36);
+  --ni-ring: rgba(0, 173, 181, 0.35);
+  --ni-focus: #00adb5;
+  --ni-surface: #2b313c;
+  --ni-pdf: #ef9a91;
 }
 
-.note-list--root {
-  margin-bottom: 1.25em;
+/* ---------- 工具条：搜索 + 主题跳转 ---------- */
+
+.ni-toolbar {
+  position: sticky;
+  /* masthead 是 position: fixed，实际高度由脚本量出来写进 --ni-sticky-top */
+  top: var(--ni-sticky-top, #{$masthead-height});
+  z-index: 5;
+  margin: 0 -0.5em;
+  padding: 0.6em 0.5em 0.5em;
+  background: var(--global-bg-color);
+  transition: box-shadow 0.2s ease;
+
+  &.is-stuck {
+    box-shadow: 0 1px 0 var(--ni-line), 0 10px 14px -14px rgba(0, 0, 0, 0.45);
+  }
 }
 
-.note-list__item {
-  /* 用 flex：PDF 条目末尾会由 assets/js/pdf-notes.js 追加一个下载按钮，
-     而 .note-list__link 是 block，不这样按钮会被挤到下一行去 */
+.ni-search {
+  position: relative;
   display: flex;
   align-items: center;
-  margin: 0;
+
+  .no-js & {
+    display: none;
+  }
 }
 
-.note-list__link {
-  display: block;
-  flex: 1 1 auto;
-  padding: 0.4em 0.7em;
+.ni-search__icon {
+  position: absolute;
+  left: 0.85em;
+  font-size: 0.82em;
+  color: var(--ni-muted);
+  pointer-events: none;
+}
+
+/* 选择器写长一点，压过 _forms.scss 的 input 默认样式和 normalize 的 input[type="search"] */
+.ni-search input[type="search"] {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0.55em 2.7em 0.55em 2.3em;
+  font: inherit;
+  font-size: 0.9em;
+  line-height: 1.5;
+  color: var(--global-text-color);
+  background: var(--ni-surface);
+  border: 1px solid var(--ni-line-strong);
   border-radius: $border-radius;
-  color: var(--global-text-color);
-  text-decoration: none;
-  transition: $global-transition;
+  box-shadow: none;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 
-  i {
-    margin-right: 0.5em;
-    opacity: 0.55;
-    font-size: 0.9em;
+  &::placeholder {
+    color: var(--ni-muted);
+    opacity: 1;
   }
 
-  /* 悬停底色是固定浅色 #fafafa（两套皮肤都是），所以文字必须配
-     --global-code-text-color（深青）—— 这正是代码块的配色组合，
-     两套皮肤下都有约 10:1。
-     不能用 --global-text-color（深色皮肤下它是浅灰 #eaeaea，铺在 #fafafa
-     上只有约 1.1:1），也不能用 --global-link-color-hover（深色皮肤下是
-     mix(#000, link, 25%)，对 #fafafa 只有约 3.2:1）。 */
-  &:hover,
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-decoration {
+    display: none;
+    -webkit-appearance: none;
+  }
+
+  &:hover {
+    border-color: var(--ni-line-strong);
+  }
+
   &:focus {
-    background-color: var(--global-code-background-color);
-    color: var(--global-code-text-color);
-
-    i {
-      opacity: 1;
-      color: var(--global-code-text-color);
-    }
+    border-color: var(--ni-focus);
+    box-shadow: 0 0 0 3px var(--ni-ring);
+    outline: none;
   }
 }
 
-/* ---------- 可折叠的文件夹 ---------- */
+.ni-search__key {
+  position: absolute;
+  right: 0.65em;
+  padding: 0.15em 0.45em;
+  font-family: $monospace;
+  font-size: 0.7em;
+  line-height: 1.2;
+  color: var(--ni-muted);
+  border: 1px solid var(--ni-line-strong);
+  border-radius: 3px;
+  pointer-events: none;
 
-.note-folder {
-  margin-bottom: 0.35em;
-}
-
-.note-subfolder {
-  margin-bottom: 0.2em;
-}
-
-.note-folder__summary,
-.note-subfolder__summary {
-  display: flex;
-  align-items: center;
-  gap: 0.5em;
-  padding: 0.55em 0.7em;
-  border-bottom: 1px solid var(--global-border-color);
-  border-radius: $border-radius $border-radius 0 0;
-  font-size: $type-size-5;
-  color: var(--global-text-color);
-  cursor: pointer;
-  user-select: none;
-  transition: $global-transition;
-
-  /* 去掉 <summary> 的默认三角标记：Chrome/Safari 用 ::-webkit-details-marker，
-     Firefox 用 list-style */
-  list-style: none;
-
-  &::-webkit-details-marker {
+  .ni-search input:focus ~ &,
+  .ni-search.has-value & {
     display: none;
   }
 
-  &::marker {
-    content: "";
+  /* 触屏设备没有键盘快捷键 */
+  @media (hover: none) {
+    display: none;
+  }
+}
+
+.ni-search .ni-search__clear {
+  position: absolute;
+  right: 0.4em;
+  display: grid;
+  place-items: center;
+  width: 1.7em;
+  height: 1.7em;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85em;
+  color: var(--ni-muted);
+  background: none;
+  border: 0;
+  border-radius: $border-radius;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--global-text-color);
+    background: var(--ni-hover);
+  }
+}
+
+.ni-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.6em;
+}
+
+.ni a.ni-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.18em 0.7em;
+  font-size: 0.76em;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: var(--global-text-color);
+  text-decoration: none;
+  border: 1px solid var(--ni-line-strong);
+  border-radius: 999px;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    border-color: var(--global-text-color-light);
   }
 
-  i {
-    opacity: 0.6;
-    font-size: 0.9em;
+  &.is-active {
+    color: var(--global-bg-color);
+    background: var(--global-text-color-light);
+    border-color: var(--global-text-color-light);
+  }
+}
+
+.ni-chip__n {
+  font-size: 0.88em;
+  color: var(--ni-muted);
+
+  .is-active > & {
+    color: inherit;
+    opacity: 0.8;
+  }
+}
+
+.ni-statusbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3em 1em;
+  margin-top: 0.5em;
+  font-size: 0.76em;
+  color: var(--ni-muted);
+}
+
+.ni-bulk {
+  display: inline-flex;
+  gap: 0.9em;
+
+  .no-js & {
+    display: none;
   }
 
-  /* 和 .note-list__link 用同一组安全配色（浅底 + 深青字） */
-  &:hover,
-  &:focus-visible {
-    background-color: var(--global-code-background-color);
-    color: var(--global-code-text-color);
+  button {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    color: var(--ni-muted);
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: var(--ni-line-strong);
+    text-underline-offset: 0.2em;
 
-    i {
-      opacity: 1;
-      color: var(--global-code-text-color);
+    &:hover {
+      color: var(--global-text-color-light);
+      text-decoration-color: currentColor;
     }
   }
 }
 
-.note-subfolder__summary {
-  flex-wrap: wrap;
-  padding: 0.35em 0.7em;
-  border-bottom: 0;
-  font-size: 0.95em;
+.ni .ni-notice {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  margin-top: 0.35em;
+  font-size: 0.76em;
+  color: var(--ni-muted);
 }
 
-/* 文件夹名后面的关键词备注。
-   这里刻意「不」单独设 color —— 让它继承 summary 的颜色（普通态是
-   --global-text-color，悬停态被 summary 的 :hover 换成 --global-code-text-color），
-   两种状态下都安全。只靠字号和字重跟文件夹名区分。
-   （如果这里写死 --global-text-color-light，悬停时它会落在 #fafafa 的浅底上，
-   深色皮肤下只有约 1.7:1） */
-.note-subfolder__keywords {
-  min-width: 0;
-  font-size: 0.82em;
-  font-weight: normal;
+.ni-cross {
+  margin-top: 1.1em;
+}
 
-  &::before {
-    /* 用破折号而不是「·」：关键词内部本身也用「·」分隔多个主题，
-       分隔符得跟它区分开 */
-    content: "—";
-    margin: 0 0.5em;
-    opacity: 0.55;
+/* ---------- 主题 ---------- */
+
+.ni-topic {
+  margin-top: 1.1em;
+  /* 跳转落点：masthead + 工具条 + 一点空隙（两个高度都由脚本量出来） */
+  scroll-margin-top: calc(var(--ni-sticky-top, #{$masthead-height}) + var(--ni-toolbar-h, 6.5em) + 0.6em);
+
+  > details > summary {
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
   }
 }
 
-/* 小箭头：展开时转 90° */
-.note-folder__chevron {
-  transition: transform 0.2s ease-in-out;
+.ni-cross + .ni-topic {
+  margin-top: 1.5em;
 }
 
-.note-folder[open] > .note-folder__summary > .note-folder__chevron,
-.note-subfolder[open] > .note-subfolder__summary > .note-folder__chevron {
-  transform: rotate(90deg);
+.ni-topic__head {
+  display: grid;
+  grid-template-columns: 1.1em minmax(0, 1fr) auto;
+  grid-template-areas:
+    "chev name meta"
+    ".    desc desc";
+  align-items: baseline;
+  column-gap: 0.45em;
+  row-gap: 0.15em;
+  padding: 0.3em 0 0.5em;
+  border-bottom: 1px solid var(--global-border-color);
+  cursor: pointer;
+  user-select: none;
+
+  &:hover .ni-topic__name {
+    color: var(--global-text-color-light);
+  }
 }
 
-.note-folder__name,
-.note-subfolder__name {
+.ni-chev {
+  font-size: 0.7em;
+  text-align: center;
+  color: var(--ni-muted);
+  transition: transform 0.2s ease;
+
+  details[open] > summary > & {
+    transform: rotate(90deg);
+  }
+}
+
+.ni-topic__head > .ni-chev {
+  grid-area: chev;
+  align-self: center;
+}
+
+.ni .ni-topic__name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: inherit;   /* 主题的 h1–h6 自带 $header-font-family，没有中文字体 */
+  font-size: 1.12em;
+  line-height: 1.3;
+  font-weight: 650;
+  transition: color 0.15s ease;
+}
+
+.ni-topic__meta {
+  grid-area: meta;
+  padding-left: 0.5em;
+  font-size: 0.74em;
+  white-space: nowrap;
+  color: var(--ni-muted);
+}
+
+.ni-topic__desc {
+  grid-area: desc;
+  font-size: 0.82em;
+  line-height: 1.55;
+  color: var(--ni-muted);
+}
+
+.ni-topic--misc .ni-topic__name {
+  font-size: 1em;
   font-weight: 600;
 }
 
-/* 条数徽标：颜色继承 summary（不额外调色/降透明度），只靠字号和描边区分，
-   这样在任何背景（普通 / 悬停）下都跟标题一样清晰 */
-.note-folder__count {
-  margin-left: auto;
-  padding: 0.1em 0.55em;
-  border: 1px solid var(--global-border-color);
-  border-radius: 999px;
-  font-size: 0.7em;
-  font-weight: normal;
+.ni-topic__body {
+  padding-bottom: 0.3em;
+}
+
+.ni-topic__intro {
+  margin: 0.75em 0 0.1em;
+}
+
+.ni a.ni-overview {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.22em 0.85em;
+  font-size: 0.78em;
+  font-weight: 600;
   line-height: 1.5;
-}
-
-/* 展开后的内容区，往右缩进一级 */
-.note-folder__body {
-  margin-left: 0.35em;
-  padding: 0.4em 0 0.4em 0.9em;
-  border-left: 1px solid var(--global-border-color);
-}
-
-/* ---------- 索引页里的 PDF 条目 ---------- */
-
-/* PDF 列表紧跟在同名文件夹的笔记列表后面，稍微缩一点做区分 */
-.note-list--pdf {
-  margin-top: 0.15em;
-  margin-bottom: 0.35em;
-}
-
-/* 末尾的「PDF」小徽标：颜色继承链接（普通态 --global-text-color，悬停态被
-   .note-list__link:hover 换成 --global-code-text-color），两种状态下都安全 ——
-   这跟 .note-subfolder__keywords 是同一个道理，不要在这里写死颜色 */
-.note-pdf-badge {
-  margin-left: 0.5em;
-  padding: 0.05em 0.4em;
-  border: 1px solid var(--global-border-color);
+  white-space: nowrap;
+  color: var(--global-text-color-light);
+  text-decoration: none;
+  border: 1px solid currentColor;
   border-radius: 999px;
-  font-size: 0.7em;
-  font-weight: normal;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+  i {
+    font-size: 0.85em;
+    transition: transform 0.15s ease;
+  }
+
+  &:hover {
+    color: var(--global-bg-color);
+    text-decoration: none;
+    background: var(--global-text-color-light);
+    border-color: var(--global-text-color-light);
+
+    i {
+      transform: translateX(2px);
+    }
+  }
+}
+
+/* ---------- 分组标题（Topic notes / Papers） ---------- */
+
+.ni-group {
+  margin-top: 1em;
+}
+
+.ni .ni-group__label {
+  display: flex;
+  font-family: inherit;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 0 0.2em;
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ni-muted);
+
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--ni-line);
+  }
+}
+
+.ni-group__n {
+  font-weight: 400;
+}
+
+.ni-subgroup {
+  margin-top: 0.45em;
+
+  .ni-list {
+    margin-left: 0.5em;
+    padding-left: 0.7em;
+    border-left: 1px solid var(--ni-line);
+  }
+}
+
+.ni .ni-sub {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  font-size: 0.72em;
+  color: var(--ni-muted);
+
+  i {
+    font-size: 0.9em;
+    opacity: 0.8;
+  }
+}
+
+/* ---------- 笔记行：类型标签 + 标题 ---------- */
+
+.ni a.ni-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65em;
+  margin: 0 -0.55em;
+  padding: 0.36em 0.55em;
+  font-size: 0.9em;
+  line-height: 1.45;
+  color: var(--global-text-color);
+  text-decoration: none;
+  border-radius: $border-radius;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    text-decoration: none;
+    background: var(--ni-hover);
+
+    .ni-title {
+      color: var(--global-text-color-light);
+    }
+  }
+
+  .ni-kind {
+    min-width: 4.8em;
+  }
+}
+
+.ni-title {
+  min-width: 0;
+  transition: color 0.15s ease;
+}
+
+.ni-row__hint {
+  margin-left: auto;
+  padding-left: 0.8em;
+  font-size: 0.82em;
+  white-space: nowrap;
+  color: var(--ni-muted);
+}
+
+/* 类型标签：统一中性描边，只有 PDF 用红色 */
+.ni-kind {
+  flex: none;
+  display: inline-block;
+  min-width: 3em;
+  padding: 0 0.45em;
+  font-size: 0.72em;
   line-height: 1.6;
-  vertical-align: 0.1em;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--ni-muted);
+  border: 1px solid var(--ni-line-strong);
+  border-radius: 3px;
+  position: relative;
+  top: -0.1em;
+}
+
+.ni-kind--none {
+  border-color: transparent;
+}
+
+.ni a.ni-kind {
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    background: var(--ni-hover);
+    border-color: var(--global-text-color-light);
+  }
+}
+
+.ni a.ni-kind--pdf,
+.ni a.ni-kind--pdf:hover {
+  color: var(--ni-pdf);
+  border-color: var(--ni-pdf);
+}
+
+/* ---------- 论文行：编号 | 中文短题 + 英文原题 | 文档标签 ---------- */
+
+.ni-paper {
+  display: grid;
+  /* 编号列宽按本主题最长的编号算（--ni-idw 由数据给出） */
+  grid-template-columns: var(--ni-idw, 5em) minmax(0, 1fr) auto;
+  grid-template-areas: "id main links";
+  align-items: center;
+  column-gap: 0.9em;
+  margin: 0 -0.55em;
+  padding: 0.36em 0.55em;
+  border-radius: $border-radius;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background: var(--ni-hover);
+  }
+}
+
+.ni a.ni-paper__id {
+  grid-area: id;
+  align-self: start;
+  padding-top: 0.3em;
+  font-family: $monospace;
+  font-size: 0.74em;
+  white-space: nowrap;
+  color: var(--ni-muted);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--global-text-color-light);
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
+  }
+}
+
+.ni a.ni-paper__main {
+  grid-area: main;
+  display: block;
+  min-width: 0;
+  color: var(--global-text-color);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: none;
+
+    .ni-paper__title {
+      color: var(--global-text-color-light);
+    }
+  }
+}
+
+.ni-paper__title {
+  display: block;
+  font-size: 0.9em;
+  line-height: 1.45;
+  transition: color 0.15s ease;
+}
+
+.ni-paper__en {
+  display: block;
+  margin-top: 0.05em;
+  overflow: hidden;
+  font-size: 0.74em;
+  line-height: 1.45;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--ni-muted);
+}
+
+.ni-paper__links {
+  grid-area: links;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.3em;
+
+  .ni-kind {
+    top: 0;
+  }
+}
+
+/* ---------- 附件 ---------- */
+
+.ni-attach {
+  margin-top: 0.8em;
+
+  > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    font-size: 0.74em;
+    color: var(--ni-muted);
+    cursor: pointer;
+    list-style: none;
+    border-radius: $border-radius;
+    transition: color 0.15s ease;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      color: var(--global-text-color-light);
+    }
+  }
+}
+
+.ni-attach__groups {
+  display: grid;
+  gap: 0.3em;
+  margin: 0.4em 0 0 0.35em;
+  padding-left: 0.85em;
+  border-left: 1px solid var(--ni-line);
+}
+
+.ni-attach__group {
+  font-size: 0.74em;
+  line-height: 1.75;
+}
+
+.ni-attach__name {
+  margin-right: 0.6em;
+  font-weight: 600;
+  color: var(--ni-muted);
+}
+
+.ni .ni-attach__group a {
+  margin-right: 0.4em;
+  white-space: nowrap;
+  color: var(--global-text-color);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--ni-line-strong);
+
+  &:hover {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    border-bottom-color: currentColor;
+  }
+}
+
+.ni .ni-empty {
+  margin-top: 1.4em;
+  padding: 2em 1em;
+  font-size: 0.86em;
+  text-align: center;
+  color: var(--ni-muted);
+  border: 1px dashed var(--ni-line-strong);
+  border-radius: $border-radius;
+}
+
+/* ---------- 窄屏 ---------- */
+
+@media (max-width: $small) {
+  /* 主题标签改成横向滚动的一行，省垂直空间 */
+  .ni-topics {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-right: -0.5em;
+    padding-right: 0.5em;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  /* 论文行：第一行「编号 …… 文档标签」，第二行题名 */
+  .ni-paper {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "id   links"
+      "main main";
+    row-gap: 0.2em;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+  }
+
+  .ni a.ni-paper__id {
+    align-self: center;
+    padding-top: 0;
+  }
+
+  .ni-paper__en {
+    white-space: normal;
+  }
+
+  .ni-row__hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ni *,
+  .ni *::before,
+  .ni *::after {
+    transition: none !important;
+  }
 }

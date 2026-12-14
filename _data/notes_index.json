@@ -1,0 +1,1203 @@
+{
+ "counts": {
+  "topics": 6,
+  "papers": 30,
+  "notes": 57
+ },
+ "cross": [
+  {
+   "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%97%AE%E7%AD%94%E8%AE%B0%E5%BD%95/",
+   "title": "问答记录（工作区级）",
+   "full": "问答记录（工作区级）",
+   "kind": "Q&A",
+   "k": "问答记录（工作区级） 问答记录 问答 Q&A"
+  }
+ ],
+ "topics": [
+  {
+   "dir": "FP方程与热势",
+   "name": "FP 方程与热势",
+   "desc": "黑洞热势、Fokker–Planck 方程与超对称等谱形变的文献，以及带电 AdS 热势弛豫谱的独立计算。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/%E6%80%BB%E8%A7%88-FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/",
+    "title": "总览：FP 方程与热势",
+    "k": "总览：FP 方程与热势 黑洞热势、Fokker–Planck 方程与超对称等谱形变的文献，以及带电 AdS 热势弛豫谱的独立计算。 总览 Overview"
+   },
+   "n_notes": 7,
+   "n_papers": 2,
+   "n_standalone": 2,
+   "n_attach": 1,
+   "idw": 4.8,
+   "notes": [
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/%E8%AE%A1%E7%AE%97-Charged-AdS%E7%83%AD%E5%8A%BF%E7%9A%84%E8%96%9B%E5%AE%9A%E8%B0%94%E6%96%B9%E7%A8%8B/",
+     "title": "Charged AdS 热势的薛定谔方程与 FP 弛豫谱",
+     "full": "计算：Charged AdS 热势的薛定谔方程与 FP 弛豫谱",
+     "kind": "Calc",
+     "k": "计算：Charged AdS 热势的薛定谔方程与 FP 弛豫谱 计算-Charged-AdS热势的薛定谔方程 计算 Calc"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/Charged-AdS-%E5%BC%9B%E8%B1%AB%E8%B0%B1%E7%8B%AC%E7%AB%8B%E6%8E%A8%E5%AF%BC/%E7%83%AD%E5%8A%BF%E7%9A%84%E6%9C%AC%E5%BE%81%E5%80%BC%E4%B8%8E%E5%BC%9B%E8%B1%AB%E6%97%B6%E9%97%B4/",
+     "title": "Charged AdS 黑洞热势的 Fokker–Planck 弛豫谱",
+     "full": "Charged AdS 黑洞热势的 Fokker–Planck 弛豫谱",
+     "kind": "Calc",
+     "k": "Charged AdS 黑洞热势的 Fokker–Planck 弛豫谱 热势的本征值与弛豫时间 计算 Calc"
+    }
+   ],
+   "papers": [
+    {
+     "id": "2506.04643",
+     "disp": "2506.04643",
+     "ver": "v1",
+     "title": "Schwarzschild 时空中的 Fokker–Planck 方程与超对称等谱形变",
+     "en": "Analysis of the Fokker-Planck Equation in Schwarzschild Spacetime: A Supersymmetric Connection",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2506.04643v1/%E5%A4%87%E6%B3%A8-%E8%B6%85%E5%AF%B9%E7%A7%B0%E7%AD%89%E8%B0%B1%E5%BD%A2%E5%8F%98/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：Schwarzschild 时空中的 Fokker–Planck 方程与超对称等谱形变",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2506.04643v1/%E5%A4%87%E6%B3%A8-%E8%B6%85%E5%AF%B9%E7%A7%B0%E7%AD%89%E8%B0%B1%E5%BD%A2%E5%8F%98/",
+       "full": "备注：Schwarzschild 时空中的 Fokker–Planck 方程与超对称等谱形变"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2506.04643v1/%E8%AF%91%E6%96%87-%E8%B6%85%E5%AF%B9%E7%A7%B0%E7%AD%89%E8%B0%B1%E5%BD%A2%E5%8F%98/",
+       "full": "Schwarzschild 时空中 Fokker-Planck 方程的分析：一个超对称的联系"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2506.04643v1/2506.04643v1.pdf",
+     "k": "2506.04643 2506.04643 2506.04643v1 备注 Notes 备注：Schwarzschild 时空中的 Fokker–Planck 方程与超对称等谱形变 备注-超对称等谱形变 译文 Translation Schwarzschild 时空中 Fokker-Planck 方程的分析：一个超对称的联系 译文-超对称等谱形变"
+    },
+    {
+     "id": "2111.05856",
+     "disp": "2111.05856",
+     "ver": "v1",
+     "title": "黑洞热势与 Fokker–Planck 方程",
+     "en": "Fokker-Planck equation for black holes in thermal potential",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：黑洞热势与 Fokker–Planck 方程",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
+       "full": "备注：黑洞热势与 Fokker–Planck 方程"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2111.05856v1/%E8%AF%91%E6%96%87-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
+       "full": "Fokker-Planck 方程用于热势中的黑洞"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/arXiv-2111.05856v1/2111.05856v1.pdf",
+     "k": "2111.05856 2111.05856 2111.05856v1 备注 Notes 备注：黑洞热势与 Fokker–Planck 方程 备注-热势与Fokker-Planck方程 译文 Translation Fokker-Planck 方程用于热势中的黑洞 译文-热势与Fokker-Planck方程"
+    }
+   ],
+   "attach": [
+    {
+     "label": "Topic folder",
+     "k": "Topic folder UnravelingCriticalDynamicsinRN-AdSBlackHolesviaInformationGeometry",
+     "files": [
+      {
+       "name": "UnravelingCriticalDynamicsinRN-AdSBlackHolesviaInformationGeometry",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/FP%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%83%AD%E5%8A%BF/UnravelingCriticalDynamicsinRN-AdSBlackHolesviaInformationGeometry.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "QNM与黑洞热力学",
+   "name": "QNM 与黑洞热力学",
+   "desc": "用准正规模研究黑洞热力学和相变的论文，以及腔内 QNM 的独立计算。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/%E6%80%BB%E8%A7%88-QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/",
+    "title": "总览：用 QNM 研究黑洞热力学",
+    "k": "总览：用 QNM 研究黑洞热力学 用准正规模研究黑洞热力学和相变的论文，以及腔内 QNM 的独立计算。 总览 Overview"
+   },
+   "n_notes": 6,
+   "n_papers": 11,
+   "n_standalone": 3,
+   "n_attach": 20,
+   "idw": 6.6,
+   "notes": [
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/%E5%A4%87%E6%B3%A8-QNM%E8%AE%A1%E7%AE%97%E6%B5%81%E7%A8%8B/",
+     "title": "QNM 的计算流程（从零讲清\"到底在解什么\"）",
+     "full": "备注：QNM 的计算流程（从零讲清\"到底在解什么\"）",
+     "kind": "Notes",
+     "k": "备注：QNM 的计算流程（从零讲清\"到底在解什么\"） 备注-QNM计算流程 备注 Notes"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/%E7%BB%93%E6%9E%9C-%E8%85%94%E5%86%85QNM%E4%B8%8EYork%E8%85%94%E7%83%AD%E5%8A%9B%E5%AD%A6-%E7%8B%AC%E7%AB%8B%E8%AE%A1%E7%AE%97/",
+     "title": "腔内 QNM × York 腔热力学：独立计算结果",
+     "full": "腔内 QNM × York 腔热力学：独立计算结果",
+     "kind": "Calc",
+     "k": "腔内 QNM × York 腔热力学：独立计算结果 结果-腔内QNM与York腔热力学-独立计算 计算 Calc"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/%E8%B0%83%E7%A0%94-QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6%E8%BF%91%E6%9C%9F%E6%96%87%E7%8C%AE/",
+     "title": "用准正规模研究黑洞热力学的近期文献",
+     "full": "用准正规模研究黑洞热力学的近期文献",
+     "kind": "Survey",
+     "k": "用准正规模研究黑洞热力学的近期文献 调研-QNM与黑洞热力学近期文献 调研 Survey"
+    }
+   ],
+   "papers": [
+    {
+     "id": "2606.11297",
+     "disp": "2606.11297",
+     "ver": "v2",
+     "title": "腔内 QNM 与热积公式（与本工作区最相关）",
+     "en": "Bouncing Geodesics, Singularities, and the Cavity Thermal Product Formula in Asymptotically Flat and de Sitter Black Holes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2606.11297v2/2606.11297v2.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2606.11297v2/2606.11297v2.pdf",
+     "k": "2606.11297 2606.11297 2606.11297v2"
+    },
+    {
+     "id": "2507.16493",
+     "disp": "2507.16493",
+     "ver": "v1",
+     "title": "伪谱与瞬态（方法论语）",
+     "en": "Transients in black hole perturbation theory",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2507.16493v1/2507.16493v1.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2507.16493v1/2507.16493v1.pdf",
+     "k": "2507.16493 2507.16493 2507.16493v1"
+    },
+    {
+     "id": "2504.04995",
+     "disp": "2504.04995",
+     "ver": "v2",
+     "title": "超临界区的\"动力学相界线\"",
+     "en": "Characterized behaviors of black hole thermodynamics in the supercritical region",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2504.04995v2/2504.04995v2.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-2504.04995v2/2504.04995v2.pdf",
+     "k": "2504.04995 2504.04995 2504.04995v2"
+    },
+    {
+     "id": "1909.11911",
+     "disp": "1909.11911",
+     "ver": "v1",
+     "title": "用 eikonal 把关系\"改正\"",
+     "en": "Null geodesics, quasinormal modes, and thermodynamic phase transition for charged black holes in asymptotically flat and dS spacetimes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/%E8%AF%91%E6%96%87-%E5%B8%A6%E7%94%B5%E9%BB%91%E6%B4%9EQNM%E4%B8%8EDavies%E7%82%B9/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "渐近平直与 de Sitter 时空中带电黑洞的零测地线、准正规模与热力学相变",
+     "links": [
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/%E8%AF%91%E6%96%87-%E5%B8%A6%E7%94%B5%E9%BB%91%E6%B4%9EQNM%E4%B8%8EDavies%E7%82%B9/",
+       "full": "渐近平直与 de Sitter 时空中带电黑洞的零测地线、准正规模与热力学相变"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/1909.11911v1.pdf",
+     "k": "1909.11911 1909.11911 1909.11911v1 译文 Translation 渐近平直与 de Sitter 时空中带电黑洞的零测地线、准正规模与热力学相变 译文-带电黑洞QNM与Davies点"
+    },
+    {
+     "id": "1712.01545",
+     "disp": "1712.01545",
+     "ver": "v2",
+     "title": "大质量引力中的小／大黑洞相变",
+     "en": "Quasinormal Modes and Van der Waals like phase transition of charged AdS black holes in Lorentz symmetry breaking massive gravity",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1712.01545v2/%E8%AF%91%E6%96%87-%E6%B4%9B%E4%BC%A6%E5%85%B9%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%A0%B4%E7%BC%BA%E5%A4%A7%E8%B4%A8%E9%87%8F%E5%BC%95%E5%8A%9B%E4%B8%AD%E7%9A%84QNM%E4%B8%8E%E7%9B%B8%E5%8F%98/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "洛伦兹对称性破缺的大质量引力中带电 AdS 黑洞的准正规模与 van der Waals 型相变",
+     "links": [
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1712.01545v2/%E8%AF%91%E6%96%87-%E6%B4%9B%E4%BC%A6%E5%85%B9%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%A0%B4%E7%BC%BA%E5%A4%A7%E8%B4%A8%E9%87%8F%E5%BC%95%E5%8A%9B%E4%B8%AD%E7%9A%84QNM%E4%B8%8E%E7%9B%B8%E5%8F%98/",
+       "full": "洛伦兹对称性破缺的大质量引力中带电 AdS 黑洞的准正规模与 van der Waals 型相变"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1712.01545v2/1712.01545v2.pdf",
+     "k": "1712.01545 1712.01545 1712.01545v2 译文 Translation 洛伦兹对称性破缺的大质量引力中带电 AdS 黑洞的准正规模与 van der Waals 型相变 译文-洛伦兹对称性破缺大质量引力中的QNM与相变"
+    },
+    {
+     "id": "1405.2644",
+     "disp": "1405.2644",
+     "ver": "v2",
+     "title": "开创性\"SBH/LBH 探针\"（必读基准）",
+     "en": "Signature of the Van der Waals like small-large charged AdS black hole phase transition in quasinormal modes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1405.2644v2/1405.2644v2.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1405.2644v2/1405.2644v2.pdf",
+     "k": "1405.2644 1405.2644 1405.2644v2"
+    },
+    {
+     "id": "1102.4014",
+     "disp": "1102.4014",
+     "ver": "v2",
+     "title": "综述（工具书）",
+     "en": "",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1102.4014v2/1102.4014v2.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1102.4014v2/1102.4014v2.pdf",
+     "k": "1102.4014 1102.4014 1102.4014v2"
+    },
+    {
+     "id": "0802.1889",
+     "disp": "0802.1889",
+     "ver": "v1",
+     "title": "反面短评（3 页，必读）",
+     "en": "Quasinormal modes and thermodynamic phase transitions",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-0802.1889v1/0802.1889v1.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-0802.1889v1/0802.1889v1.pdf",
+     "k": "0802.1889 0802.1889 0802.1889v1"
+    },
+    {
+     "id": "0802.0043",
+     "disp": "0802.0043",
+     "ver": "v1",
+     "title": "Davies 点与螺旋（平坦 RN，二阶）",
+     "en": "Quasinormal modes and second order thermodynamic phase transition for Reissner-Nordström black hole",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-0802.0043v1/0802.0043v1.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-0802.0043v1/0802.0043v1.pdf",
+     "k": "0802.0043 0802.0043 0802.0043v1"
+    },
+    {
+     "id": "gr-qc0611004",
+     "disp": "gr-qc/0611004",
+     "ver": "v1",
+     "title": "Hod 界（A 类唯一必读）",
+     "en": "Universal Bound on Dynamical Relaxation Times and Black-Hole Quasinormal Ringing",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-gr-qc0611004v1/gr-qc0611004v1.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-gr-qc0611004v1/gr-qc0611004v1.pdf",
+     "k": "gr-qc0611004 gr-qc/0611004 gr-qc0611004v1"
+    },
+    {
+     "id": "hep-th0212308",
+     "disp": "hep-th/0212308",
+     "ver": "v2",
+     "title": "HP 相变 ↔ QNM/normal mode 切换（C 类经典）",
+     "en": "Relaxation in Conformal Field Theory, Hawking-Page Transition, and Quasinormal/Normal Modes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-hep-th0212308v2/hep-th0212308v2.pdf",
+     "main_pdf": true,
+     "ext": false,
+     "full": "PDF",
+     "links": [],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-hep-th0212308v2/hep-th0212308v2.pdf",
+     "k": "hep-th0212308 hep-th/0212308 hep-th0212308v2"
+    }
+   ],
+   "attach": [
+    {
+     "label": "1909.11911 · TeX",
+     "k": "1909.11911 · TeX Heatcap_1 LOQ_3 LQds_9b LambdaQ_6b OQds_9a OmeLamds_8 OmegaLambda_2 TLam_10b TLambda_7b TOmega_4a TQ_7a Tlambda_4b Tome_10a VelocityQ_6a omelamba5_5a omelambb6_5b omelambc7_5c omelambd8_5d omelambe9_5e omelambf10_5f",
+     "files": [
+      {
+       "name": "Heatcap_1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/Heatcap_1.pdf"
+      },
+      {
+       "name": "LOQ_3",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/LOQ_3.pdf"
+      },
+      {
+       "name": "LQds_9b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/LQds_9b.pdf"
+      },
+      {
+       "name": "LambdaQ_6b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/LambdaQ_6b.pdf"
+      },
+      {
+       "name": "OQds_9a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/OQds_9a.pdf"
+      },
+      {
+       "name": "OmeLamds_8",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/OmeLamds_8.pdf"
+      },
+      {
+       "name": "OmegaLambda_2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/OmegaLambda_2.pdf"
+      },
+      {
+       "name": "TLam_10b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/TLam_10b.pdf"
+      },
+      {
+       "name": "TLambda_7b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/TLambda_7b.pdf"
+      },
+      {
+       "name": "TOmega_4a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/TOmega_4a.pdf"
+      },
+      {
+       "name": "TQ_7a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/TQ_7a.pdf"
+      },
+      {
+       "name": "Tlambda_4b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/Tlambda_4b.pdf"
+      },
+      {
+       "name": "Tome_10a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/Tome_10a.pdf"
+      },
+      {
+       "name": "VelocityQ_6a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/VelocityQ_6a.pdf"
+      },
+      {
+       "name": "omelamba5_5a",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelamba5_5a.pdf"
+      },
+      {
+       "name": "omelambb6_5b",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelambb6_5b.pdf"
+      },
+      {
+       "name": "omelambc7_5c",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelambc7_5c.pdf"
+      },
+      {
+       "name": "omelambd8_5d",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelambd8_5d.pdf"
+      },
+      {
+       "name": "omelambe9_5e",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelambe9_5e.pdf"
+      },
+      {
+       "name": "omelambf10_5f",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/QNM%E4%B8%8E%E9%BB%91%E6%B4%9E%E7%83%AD%E5%8A%9B%E5%AD%A6/arXiv-1909.11911v1/TeX/omelambf10_5f.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "准正规模QNM",
+   "name": "准正规模 QNM",
+   "desc": "黑洞准正规模的谱、激发、等谱性和边界条件研究，以及 ringdown 观测资料。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E6%80%BB%E8%A7%88-%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/",
+    "title": "准正规模 QNM",
+    "k": "准正规模 QNM 黑洞准正规模的谱、激发、等谱性和边界条件研究，以及 ringdown 观测资料。 总览 Overview"
+   },
+   "n_notes": 14,
+   "n_papers": 6,
+   "n_standalone": 5,
+   "n_attach": 1,
+   "idw": 4.8,
+   "notes": [
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E9%BB%91%E6%B4%9E%E7%9A%84QNM%EF%BC%88Quasinormal%20Mode%EF%BC%89%E6%9C%89%E4%BB%80%E4%B9%88%E7%94%A8%EF%BC%9F-%E4%BF%A1%E7%83%81/",
+     "title": "黑洞的 QNM（Quasinormal Mode）有什么用？",
+     "full": "黑洞的 QNM（Quasinormal Mode）有什么用？",
+     "kind": "",
+     "k": "黑洞的 QNM（Quasinormal Mode）有什么用？ 黑洞的QNM（Quasinormal Mode）有什么用？-信烁 笔记"
+    },
+    {
+     "group": "观测资料",
+     "notes": [
+      {
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E5%A4%87%E6%B3%A8-QNM%E8%A7%82%E6%B5%8B%E4%B8%8Eringdown%E8%B0%B1%E5%AD%A6/",
+       "title": "QNM 观测文献，与「理论数值 → 观测量」的映射",
+       "full": "备注：QNM 观测文献，与「理论数值 → 观测量」的映射",
+       "kind": "Notes",
+       "k": "备注：QNM 观测文献，与「理论数值 → 观测量」的映射 备注-QNM观测与ringdown谱学 备注 Notes"
+      },
+      {
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A-%E9%BB%91%E6%B4%9E%E7%86%B5%E6%9C%80%E5%A4%A7%E9%97%AE%E9%A2%98%E4%B8%8E%E5%BC%95%E5%8A%9B%E6%B3%A2%E8%A7%82%E6%B5%8B/",
+       "title": "黑洞的熵何时最大？从 GW250114 看并合末态与黑洞力学定律",
+       "full": "黑洞的熵何时最大？从 GW250114 看并合末态与黑洞力学定律",
+       "kind": "Survey",
+       "k": "黑洞的熵何时最大？从 GW250114 看并合末态与黑洞力学定律 调查报告-黑洞熵最大问题与引力波观测 调研 Survey"
+      },
+      {
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E8%AF%BE%E7%A8%8B%E6%8A%A5%E5%91%8A-%E6%80%8E%E6%A0%B7%E6%B5%8B%E9%87%8F%E9%BB%91%E6%B4%9E%E7%9A%84%E8%B4%A8%E9%87%8F%E8%87%AA%E6%97%8B%E5%92%8C%E7%94%B5%E8%8D%B7/",
+       "title": "怎样测量黑洞的质量、自旋和电荷？",
+       "full": "怎样测量黑洞的质量、自旋和电荷？",
+       "kind": "Report",
+       "k": "怎样测量黑洞的质量、自旋和电荷？ 课程报告-怎样测量黑洞的质量自旋和电荷 报告 Report"
+      },
+      {
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E8%AF%BE%E7%A8%8B%E6%8A%A5%E5%91%8A-Beamer/%E8%AE%B2%E7%A8%BF-%E7%AC%AC1-18%E9%A1%B5/",
+       "title": "黑洞质量、自旋和电荷的测量（第 1–19 页）",
+       "full": "讲稿：黑洞质量、自旋和电荷的测量（第 1–19 页）",
+       "kind": "Lecture",
+       "k": "讲稿：黑洞质量、自旋和电荷的测量（第 1–19 页） 讲稿-第1-18页 讲稿 Lecture"
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "id": "2611.31381",
+     "disp": "2611.31381",
+     "ver": "v1",
+     "title": "Schwarzschild 黑洞的 QNM 激发",
+     "en": "How to Play a Black Hole: Understanding Quasinormal Mode Excitation",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2611.31381v1/%E5%AF%BC%E8%AF%BB-%E9%BB%91%E6%B4%9E%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1%E6%98%AF%E6%80%8E%E6%A0%B7%E8%A2%AB%E6%BF%80%E5%8F%91%E7%9A%84/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "黑洞会怎样「响」？读懂《如何演奏一个黑洞》",
+     "links": [
+      {
+       "label": "Guide",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2611.31381v1/%E5%AF%BC%E8%AF%BB-%E9%BB%91%E6%B4%9E%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1%E6%98%AF%E6%80%8E%E6%A0%B7%E8%A2%AB%E6%BF%80%E5%8F%91%E7%9A%84/",
+       "full": "黑洞会怎样「响」？读懂《如何演奏一个黑洞》"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2611.31381v1/%E8%AF%91%E6%96%87-%E9%BB%91%E6%B4%9E%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1%E6%BF%80%E5%8F%91/",
+       "full": "如何演奏一个黑洞：理解准正规模的激发"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2611.31381v1/2611.31381v1.pdf",
+     "k": "2611.31381 2611.31381 2611.31381v1 导读 Guide 黑洞会怎样「响」？读懂《如何演奏一个黑洞》 导读-黑洞准正规模是怎样被激发的 译文 Translation 如何演奏一个黑洞：理解准正规模的激发 译文-黑洞准正规模激发"
+    },
+    {
+     "id": "2610.37028",
+     "disp": "2610.37028",
+     "ver": "v1",
+     "title": "奇点缺失与渐近 QNM 谱",
+     "en": "Can One Hear the Absence of a Singularity?",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2610.37028v1/%E5%A4%87%E6%B3%A8-%E5%A5%87%E7%82%B9%E7%BC%BA%E5%A4%B1%E4%B8%8E%E6%B8%90%E8%BF%91QNM%E8%B0%B1/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：「听得见奇点的缺席吗？」——正规黑洞的渐近 QNM 谱",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2610.37028v1/%E5%A4%87%E6%B3%A8-%E5%A5%87%E7%82%B9%E7%BC%BA%E5%A4%B1%E4%B8%8E%E6%B8%90%E8%BF%91QNM%E8%B0%B1/",
+       "full": "备注：「听得见奇点的缺席吗？」——正规黑洞的渐近 QNM 谱"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2610.37028v1/2610.37028v1.pdf",
+     "k": "2610.37028 2610.37028 2610.37028v1 备注 Notes 备注：「听得见奇点的缺席吗？」——正规黑洞的渐近 QNM 谱 备注-奇点缺失与渐近QNM谱"
+    },
+    {
+     "id": "2609.20382",
+     "disp": "2609.20382",
+     "ver": "v1",
+     "title": "近视界反射面与 Schwarzschild–AdS 的 QNM",
+     "en": "Quasinormal modes of Schwarzschild–AdS black holes with a near-horizon reflective surface",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.20382v1/%E5%A4%87%E6%B3%A8-%E8%BF%91%E8%A7%86%E7%95%8C%E5%8F%8D%E5%B0%84%E9%9D%A2Schwarzschild-AdS%E7%9A%84QNM/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：近了视界反射面下 Schwarzschild–AdS 的 QNM 谱",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.20382v1/%E5%A4%87%E6%B3%A8-%E8%BF%91%E8%A7%86%E7%95%8C%E5%8F%8D%E5%B0%84%E9%9D%A2Schwarzschild-AdS%E7%9A%84QNM/",
+       "full": "备注：近了视界反射面下 Schwarzschild–AdS 的 QNM 谱"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.20382v1/2609.20382v1.pdf",
+     "k": "2609.20382 2609.20382 2609.20382v1 备注 Notes 备注：近了视界反射面下 Schwarzschild–AdS 的 QNM 谱 备注-近视界反射面Schwarzschild-AdS的QNM"
+    },
+    {
+     "id": "2609.18105",
+     "disp": "2609.18105",
+     "ver": "v1",
+     "title": "对称性与 QNM 等谱性",
+     "en": "Symmetry preservation in black hole quasinormal mode spectra",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.18105v1/%E5%A4%87%E6%B3%A8-%E5%AF%B9%E7%A7%B0%E6%80%A7%E4%B8%8EQNM%E7%AD%89%E8%B0%B1%E6%80%A7/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：对称性与黑洞 QNM 谱的等谱性",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.18105v1/%E5%A4%87%E6%B3%A8-%E5%AF%B9%E7%A7%B0%E6%80%A7%E4%B8%8EQNM%E7%AD%89%E8%B0%B1%E6%80%A7/",
+       "full": "备注：对称性与黑洞 QNM 谱的等谱性"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2609.18105v1/2609.18105v1.pdf",
+     "k": "2609.18105 2609.18105 2609.18105v1 备注 Notes 备注：对称性与黑洞 QNM 谱的等谱性 备注-对称性与QNM等谱性"
+    },
+    {
+     "id": "2606.29101",
+     "disp": "2606.29101",
+     "ver": "v2",
+     "title": "QNM 作为重入相变探针",
+     "en": "Quasinormal modes as probes of black hole reentrant phase transitions",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2606.29101v2/%E5%A4%87%E6%B3%A8-QNM%E4%BD%9C%E4%B8%BA%E9%87%8D%E5%85%A5%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "QNM 作为重入相变的动力学探针（弱非线性充电 AdS 黑洞）",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2606.29101v2/%E5%A4%87%E6%B3%A8-QNM%E4%BD%9C%E4%B8%BA%E9%87%8D%E5%85%A5%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/",
+       "full": "QNM 作为重入相变的动力学探针（弱非线性充电 AdS 黑洞）"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2606.29101v2/2606.29101v2.pdf",
+     "k": "2606.29101 2606.29101 2606.29101v2 备注 Notes QNM 作为重入相变的动力学探针（弱非线性充电 AdS 黑洞） 备注-QNM作为重入相变探针"
+    },
+    {
+     "id": "2605.16489",
+     "disp": "2605.16489",
+     "ver": "v1",
+     "title": "弹跳奇点与 QNM 收敛域",
+     "en": "Bouncing singularities in Schwarzschild: a geometric origin of the QNM convergence region",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2605.16489v1/%E5%A4%87%E6%B3%A8-%E5%BC%B9%E8%B7%B3%E5%A5%87%E7%82%B9%E4%B8%8EQNM%E6%94%B6%E6%95%9B%E5%9F%9F/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "\"备注：Schwarzschild 的 bouncing singularity 与 QNM 收敛域",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2605.16489v1/%E5%A4%87%E6%B3%A8-%E5%BC%B9%E8%B7%B3%E5%A5%87%E7%82%B9%E4%B8%8EQNM%E6%94%B6%E6%95%9B%E5%9F%9F/",
+       "full": "\"备注：Schwarzschild 的 bouncing singularity 与 QNM 收敛域"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2605.16489v1/%E8%AF%91%E6%96%87-%E5%BC%B9%E8%B7%B3%E5%A5%87%E7%82%B9%E4%B8%8EQNM%E6%94%B6%E6%95%9B%E5%9F%9F/",
+       "full": "\"Schwarzschild 中的「弹跳奇点」：QNM 收敛域的几何起源"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/arXiv-2605.16489v1/2605.16489v1.pdf",
+     "k": "2605.16489 2605.16489 2605.16489v1 备注 Notes \"备注：Schwarzschild 的 bouncing singularity 与 QNM 收敛域 备注-弹跳奇点与QNM收敛域 译文 Translation \"Schwarzschild 中的「弹跳奇点」：QNM 收敛域的几何起源 译文-弹跳奇点与QNM收敛域"
+    }
+   ],
+   "attach": [
+    {
+     "label": "观测资料/课程报告-Beamer",
+     "k": "观测资料/课程报告-Beamer main",
+     "files": [
+      {
+       "name": "main",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E5%87%86%E6%AD%A3%E8%A7%84%E6%A8%A1QNM/%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E8%AF%BE%E7%A8%8B%E6%8A%A5%E5%91%8A-Beamer/main.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "逆向等周不等式",
+   "name": "逆向等周不等式",
+   "desc": "黑洞逆向等周不等式与逆向等周猜想的论文。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/%E6%80%BB%E8%A7%88-%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/",
+    "title": "总览：逆向等周不等式（Reverse Isoperimetric Inequality, RII）",
+    "k": "总览：逆向等周不等式（Reverse Isoperimetric Inequality, RII） 黑洞逆向等周不等式与逆向等周猜想的论文。 总览 Overview"
+   },
+   "n_notes": 4,
+   "n_papers": 3,
+   "n_standalone": 0,
+   "n_attach": 0,
+   "idw": 4.8,
+   "notes": [],
+   "papers": [
+    {
+     "id": "2609.14108",
+     "disp": "2609.14108",
+     "ver": "v1",
+     "title": "经典、Penrose 与逆向等周不等式的黑洞版本",
+     "en": "On the Classical, Penrose, and Reverse Isoperimetric Inequalities in Black Holes: Insights From AdS to Flat Riemannian Backgrounds",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2609.14108v1/%E5%A4%87%E6%B3%A8-%E7%BB%8F%E5%85%B8-%E5%BD%AD%E7%BD%97%E6%96%AF%E4%B8%8E%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：经典、Penrose 与逆向等周不等式的黑洞版本",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2609.14108v1/%E5%A4%87%E6%B3%A8-%E7%BB%8F%E5%85%B8-%E5%BD%AD%E7%BD%97%E6%96%AF%E4%B8%8E%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/",
+       "full": "备注：经典、Penrose 与逆向等周不等式的黑洞版本"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2609.14108v1/2609.14108v1.pdf",
+     "k": "2609.14108 2609.14108 2609.14108v1 备注 Notes 备注：经典、Penrose 与逆向等周不等式的黑洞版本 备注-经典-彭罗斯与逆向等周不等式"
+    },
+    {
+     "id": "2606.28427",
+     "disp": "2606.28427",
+     "ver": "v1",
+     "title": "逆向等周猜想作为 Noether 荷稳定性定理",
+     "en": "Reverse Isoperimetric Conjecture as a Noether-Charge Stability Theorem",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2606.28427v1/%E5%A4%87%E6%B3%A8-%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E7%8C%9C%E6%83%B3%E4%BD%9C%E4%B8%BANoether%E8%8D%B7%E7%A8%B3%E5%AE%9A%E6%80%A7%E5%AE%9A%E7%90%86/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：逆向等周猜想作为 Noether 荷稳定性定理",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2606.28427v1/%E5%A4%87%E6%B3%A8-%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E7%8C%9C%E6%83%B3%E4%BD%9C%E4%B8%BANoether%E8%8D%B7%E7%A8%B3%E5%AE%9A%E6%80%A7%E5%AE%9A%E7%90%86/",
+       "full": "备注：逆向等周猜想作为 Noether 荷稳定性定理"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2606.28427v1/2606.28427v1.pdf",
+     "k": "2606.28427 2606.28427 2606.28427v1 备注 Notes 备注：逆向等周猜想作为 Noether 荷稳定性定理 备注-逆向等周猜想作为Noether荷稳定性定理"
+    },
+    {
+     "id": "2508.13235",
+     "disp": "2508.13235",
+     "ver": "v3",
+     "title": "逆向等周不等式的几何–分析证明",
+     "en": "A proof of the reverse isoperimetric inequality using a geometric–analytic approach",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2508.13235v3/%E5%A4%87%E6%B3%A8-%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%9A%84%E5%87%A0%E4%BD%95%E5%88%86%E6%9E%90%E8%AF%81%E6%98%8E/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：逆向等周不等式的几何–分析证明",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2508.13235v3/%E5%A4%87%E6%B3%A8-%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%9A%84%E5%87%A0%E4%BD%95%E5%88%86%E6%9E%90%E8%AF%81%E6%98%8E/",
+       "full": "备注：逆向等周不等式的几何–分析证明"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%80%86%E5%90%91%E7%AD%89%E5%91%A8%E4%B8%8D%E7%AD%89%E5%BC%8F/arXiv-2508.13235v3/2508.13235v3.pdf",
+     "k": "2508.13235 2508.13235 2508.13235v3 备注 Notes 备注：逆向等周不等式的几何–分析证明 备注-逆向等周不等式的几何分析证明"
+    }
+   ],
+   "attach": []
+  },
+  {
+   "dir": "黑洞相变动力学",
+   "name": "黑洞相变动力学",
+   "desc": "黑洞相变速率、平均首通时间、自由能景观和系综平均研究，并保存腔壁热力学的独立推导与计算。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/%E6%80%BB%E8%A7%88-%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/",
+    "title": "黑洞相变动力学",
+    "k": "黑洞相变动力学 黑洞相变速率、平均首通时间、自由能景观和系综平均研究，并保存腔壁热力学的独立推导与计算。 总览 Overview"
+   },
+   "n_notes": 15,
+   "n_papers": 6,
+   "n_standalone": 4,
+   "n_attach": 27,
+   "idw": 4.8,
+   "notes": [
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/RN%E8%85%94%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%A4%A7%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98-%E5%8F%AF%E6%A0%B8%E9%AA%8C%E6%8E%A8%E5%AF%BC/",
+     "title": "RN 腔中的小/大黑洞相变与临界点：与 Schwarzschild 腔、RN–AdS 的对比",
+     "full": "RN 腔中的小/大黑洞相变与临界点：与 Schwarzschild 腔、RN–AdS 的对比",
+     "kind": "Calc",
+     "k": "RN 腔中的小/大黑洞相变与临界点：与 Schwarzschild 腔、RN–AdS 的对比 RN腔中的小大黑洞相变-可核验推导 计算 Calc"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/RN%E8%85%94%E7%89%88-%E4%BB%8ERN-AdS%E7%A7%BB%E6%A4%8D%E7%9A%84%E5%AE%8C%E6%95%B4%E8%AE%A1%E7%AE%97/",
+     "title": "RN 黑洞在腔中：把 arXiv:2211.03512 的 RN-AdS 算例移植到腔壁框架",
+     "full": "RN 黑洞在腔中：把 arXiv:2211.03512 的 RN-AdS 算例移植到腔壁框架",
+     "kind": "Calc",
+     "k": "RN 黑洞在腔中：把 arXiv:2211.03512 的 RN-AdS 算例移植到腔壁框架 RN腔版-从RN-AdS移植的完整计算 计算 Calc"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/%E5%B8%A6%E8%85%94%E5%A3%81%E9%BB%91%E6%B4%9E%E6%9B%BF%E6%8D%A2RN-AdS%E8%83%8C%E6%99%AF-%E5%8F%AF%E6%A0%B8%E9%AA%8C%E6%8E%A8%E5%AF%BC/",
+     "title": "用带腔壁黑洞替换 2211.03512 中 RN–AdS 背景：可核验推导",
+     "full": "用带腔壁黑洞替换 2211.03512 中 RN–AdS 背景：可核验推导",
+     "kind": "Calc",
+     "k": "用带腔壁黑洞替换 2211.03512 中 RN–AdS 背景：可核验推导 带腔壁黑洞替换RN-AdS背景-可核验推导 计算 Calc"
+    },
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/%E9%AA%8C%E8%AF%81%E8%AE%A1%E7%AE%97-%E8%85%94%E4%B8%AD%E9%BB%91%E6%B4%9E%E8%87%AA%E7%94%B1%E8%83%BD%E5%9B%BE%E6%99%AF%E4%B8%8E%E9%80%83%E9%80%B8%E7%8E%87/",
+     "title": "把 arXiv:2604.25791 的 AdS 方案移植到 arXiv:2607.03749 的腔壁框架",
+     "full": "验证计算：把 arXiv:2604.25791 的 AdS 方案移植到 arXiv:2607.03749 的腔壁框架",
+     "kind": "Calc",
+     "k": "验证计算：把 arXiv:2604.25791 的 AdS 方案移植到 arXiv:2607.03749 的腔壁框架 验证计算-腔中黑洞自由能图景与逃逸率 计算 Calc"
+    }
+   ],
+   "papers": [
+    {
+     "id": "2609.24344",
+     "disp": "2609.24344",
+     "ver": "v1",
+     "title": "系综平均的鞍点阶普适性",
+     "en": "Saddle-Order Universality in Ensemble-Averaged Black Hole Thermodynamics",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2609.24344v1/%E5%A4%87%E6%B3%A8-%E7%B3%BB%E7%BB%BC%E5%B9%B3%E5%9D%87%E7%9A%84%E9%9E%8D%E7%82%B9%E9%98%B6%E6%99%AE%E9%80%82%E6%80%A7/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：系综平均广义自由能的鞍点阶普适性",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2609.24344v1/%E5%A4%87%E6%B3%A8-%E7%B3%BB%E7%BB%BC%E5%B9%B3%E5%9D%87%E7%9A%84%E9%9E%8D%E7%82%B9%E9%98%B6%E6%99%AE%E9%80%82%E6%80%A7/",
+       "full": "备注：系综平均广义自由能的鞍点阶普适性"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2609.24344v1/2609.24344v1.pdf",
+     "k": "2609.24344 2609.24344 2609.24344v1 备注 Notes 备注：系综平均广义自由能的鞍点阶普适性 备注-系综平均的鞍点阶普适性"
+    },
+    {
+     "id": "2607.03749",
+     "disp": "2607.03749",
+     "ver": "v2",
+     "title": "Schwarzschild 黑洞的全息热机",
+     "en": "Holographic heat engines for Schwarzschild black holes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/%E5%A4%87%E6%B3%A8-%E5%85%A8%E6%81%AF%E7%83%AD%E6%9C%BA/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：arXiv:2607.03749 — Holographic heat engines for Schwarzschild black holes",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/%E5%A4%87%E6%B3%A8-%E5%85%A8%E6%81%AF%E7%83%AD%E6%9C%BA/",
+       "full": "备注：arXiv:2607.03749 — Holographic heat engines for Schwarzschild black holes"
+      },
+      {
+       "label": "Summary",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/%E6%80%BB%E7%BB%93-%E5%85%A8%E6%81%AF%E7%83%AD%E6%9C%BA-Schwarzschild%E9%BB%91%E6%B4%9E/",
+       "full": "总结：Schwarzschild 黑洞的全息热机"
+      },
+      {
+       "label": "Review 1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/%E5%AE%A1%E7%A8%BF-%E5%85%A8%E6%81%AF%E7%83%AD%E6%9C%BA-%E9%97%AE%E9%A2%98%E6%B8%85%E5%8D%95/",
+       "full": "审稿 / 校对报告：arXiv:2607.03749v2 — Holographic heat engines for Schwarzschild black holes"
+      },
+      {
+       "label": "Review 2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/%E5%AE%A1%E7%A8%BF%E6%84%8F%E8%A7%81-%E7%8B%AC%E7%AB%8B%E5%A4%8D%E6%A0%B8/",
+       "full": "《Holographic heat engines for Schwarzschild black holes》独立审稿复核"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/2607.03749v2.pdf",
+     "k": "2607.03749 2607.03749 2607.03749v2 备注 Notes 备注：arXiv:2607.03749 — Holographic heat engines for Schwarzschild black holes 备注-全息热机 总结 Summary 总结：Schwarzschild 黑洞的全息热机 总结-全息热机-Schwarzschild黑洞 审稿 Review 审稿 / 校对报告：arXiv:2607.03749v2 — Holographic heat engines for Schwarzschild black holes 审稿-全息热机-问题清单 审稿 Review 《Holographic heat engines for Schwarzschild black holes》独立审稿复核 审稿意见-独立复核"
+    },
+    {
+     "id": "2604.25791",
+     "disp": "2604.25791",
+     "ver": "v1",
+     "title": "平均首通时间与 Kramers 逃逸率",
+     "en": "Mean first passage time and the Kramers escape rate of phase transitions for the Bardeen-AdS-class black hole",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2604.25791v1/%E6%80%BB%E7%BB%93-%E5%B9%B3%E5%9D%87%E9%A6%96%E9%80%9A%E6%97%B6%E9%97%B4%E4%B8%8EKramers%E9%80%83%E9%80%B8%E7%8E%87/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "总结：Bardeen-AdS 类黑洞相变的平均首通时间与 Kramers 逃逸率",
+     "links": [
+      {
+       "label": "Summary",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2604.25791v1/%E6%80%BB%E7%BB%93-%E5%B9%B3%E5%9D%87%E9%A6%96%E9%80%9A%E6%97%B6%E9%97%B4%E4%B8%8EKramers%E9%80%83%E9%80%B8%E7%8E%87/",
+       "full": "总结：Bardeen-AdS 类黑洞相变的平均首通时间与 Kramers 逃逸率"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2604.25791v1/2604.25791v1.pdf",
+     "k": "2604.25791 2604.25791 2604.25791v1 总结 Summary 总结：Bardeen-AdS 类黑洞相变的平均首通时间与 Kramers 逃逸率 总结-平均首通时间与Kramers逃逸率"
+    },
+    {
+     "id": "2505.24148",
+     "disp": "2505.24148",
+     "ver": "v1",
+     "title": "黑洞相变的临界慢化与超临界区的动力学交叉",
+     "en": "Critical slowing down of black hole phase transition and kinetic crossover in supercritical regime",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%BE%81%E5%80%BC%E7%9A%84%E7%89%A9%E7%90%86%E5%90%AB%E4%B9%89/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？",
+     "links": [
+      {
+       "label": "Guide",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%BE%81%E5%80%BC%E7%9A%84%E7%89%A9%E7%90%86%E5%90%AB%E4%B9%89/",
+       "full": "黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%AF%91%E6%96%87-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E8%B6%85%E4%B8%B4%E7%95%8C%E5%8A%A8%E5%8A%9B%E5%AD%A6%E4%BA%A4%E5%8F%89/",
+       "full": "黑洞相变的临界慢化与超临界区的动力学交叉"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/2505.24148v1.pdf",
+     "k": "2505.24148 2505.24148 2505.24148v1 导读 Guide 黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？ 解读-临界慢化与本征值的物理含义 译文 Translation 黑洞相变的临界慢化与超临界区的动力学交叉 译文-临界慢化与超临界动力学交叉"
+    },
+    {
+     "id": "2211.03512",
+     "disp": "2211.03512",
+     "ver": "v2",
+     "title": "带电 AdS 黑洞的相变速率",
+     "en": "Rate of the phase transition for a charged anti-de Sitter black hole",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2211.03512v2/%E6%80%BB%E7%BB%93-%E7%94%B5%E8%8D%B7AdS%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E9%80%9F%E7%8E%87/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "总结：带电 AdS 黑洞相变的速率（Kramers 逃逸率）",
+     "links": [
+      {
+       "label": "Summary",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2211.03512v2/%E6%80%BB%E7%BB%93-%E7%94%B5%E8%8D%B7AdS%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E9%80%9F%E7%8E%87/",
+       "full": "总结：带电 AdS 黑洞相变的速率（Kramers 逃逸率）"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2211.03512v2/2211.03512v2.pdf",
+     "k": "2211.03512 2211.03512 2211.03512v2 总结 Summary 总结：带电 AdS 黑洞相变的速率（Kramers 逃逸率） 总结-电荷AdS黑洞相变速率"
+    },
+    {
+     "id": "2111.05856",
+     "disp": "2111.05856",
+     "ver": "v1",
+     "title": "黑洞热势与 Fokker–Planck 方程",
+     "en": "Fokker-Planck equation for black holes in thermal potential",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：黑洞热势与 Fokker–Planck 方程",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/%E5%A4%87%E6%B3%A8-%E7%83%AD%E5%8A%BF%E4%B8%8EFokker-Planck%E6%96%B9%E7%A8%8B/",
+       "full": "备注：黑洞热势与 Fokker–Planck 方程"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2111.05856v1/2111.05856v1.pdf",
+     "k": "2111.05856 2111.05856 2111.05856v1 备注 Notes 备注：黑洞热势与 Fokker–Planck 方程 备注-热势与Fokker-Planck方程"
+    }
+   ],
+   "attach": [
+    {
+     "label": "2505.24148 · TeX",
+     "k": "2505.24148 · TeX 3Dplot_Eigenvalues_SBH Bifurcation_plot Dplot_eigen_SBH Eigenvalue_VaryingP Eigenvalue_VaryingT Eigenvalue_double_well Eigenvalue_double_well_mu1 Landscapes_bifurcation Landscapes_varying_P Landscapes_varying_T Phase_Diagram",
+     "files": [
+      {
+       "name": "3Dplot_Eigenvalues_SBH",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/3Dplot_Eigenvalues_SBH.pdf"
+      },
+      {
+       "name": "Bifurcation_plot",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Bifurcation_plot.pdf"
+      },
+      {
+       "name": "Dplot_eigen_SBH",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Dplot_eigen_SBH.pdf"
+      },
+      {
+       "name": "Eigenvalue_VaryingP",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Eigenvalue_VaryingP.pdf"
+      },
+      {
+       "name": "Eigenvalue_VaryingT",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Eigenvalue_VaryingT.pdf"
+      },
+      {
+       "name": "Eigenvalue_double_well",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Eigenvalue_double_well.pdf"
+      },
+      {
+       "name": "Eigenvalue_double_well_mu1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Eigenvalue_double_well_mu1.pdf"
+      },
+      {
+       "name": "Landscapes_bifurcation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Landscapes_bifurcation.pdf"
+      },
+      {
+       "name": "Landscapes_varying_P",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Landscapes_varying_P.pdf"
+      },
+      {
+       "name": "Landscapes_varying_T",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Landscapes_varying_T.pdf"
+      },
+      {
+       "name": "Phase_Diagram",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/TeX/Phase_Diagram.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · references",
+     "k": "2505.24148 · references Awal-Phukon-2026-2605.15655v1 Dekker-van-Kampen-1979-Eigenvalues-of-a-diffusion-process-with-a-critical-point Liu-Wang-RNAdS-2109.14319v5",
+     "files": [
+      {
+       "name": "Awal-Phukon-2026-2605.15655v1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/Awal-Phukon-2026-2605.15655v1.pdf"
+      },
+      {
+       "name": "Dekker-van-Kampen-1979-Eigenvalues-of-a-diffusion-process-with-a-critical-point",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/Dekker-van-Kampen-1979-Eigenvalues-of-a-diffusion-process-with-a-critical-point.pdf"
+      },
+      {
+       "name": "Liu-Wang-RNAdS-2109.14319v5",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/Liu-Wang-RNAdS-2109.14319v5.pdf"
+      }
+     ]
+    },
+    {
+     "label": "cavity_rn_phase_transition",
+     "k": "cavity_rn_phase_transition 01_temperature_curves 02_free_energy 03_coexistence 04_order_parameter",
+     "files": [
+      {
+       "name": "01_temperature_curves",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_rn_phase_transition/01_temperature_curves.pdf"
+      },
+      {
+       "name": "02_free_energy",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_rn_phase_transition/02_free_energy.pdf"
+      },
+      {
+       "name": "03_coexistence",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_rn_phase_transition/03_coexistence.pdf"
+      },
+      {
+       "name": "04_order_parameter",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_rn_phase_transition/04_order_parameter.pdf"
+      }
+     ]
+    },
+    {
+     "label": "cavity_schwarzschild_rates",
+     "k": "cavity_schwarzschild_rates 01_landscapes 02_branches_barriers 02a_branches 02b_barriers 03_rates 04_rate_asymmetry",
+     "files": [
+      {
+       "name": "01_landscapes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/01_landscapes.pdf"
+      },
+      {
+       "name": "02_branches_barriers",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/02_branches_barriers.pdf"
+      },
+      {
+       "name": "02a_branches",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/02a_branches.pdf"
+      },
+      {
+       "name": "02b_barriers",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/02b_barriers.pdf"
+      },
+      {
+       "name": "03_rates",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/03_rates.pdf"
+      },
+      {
+       "name": "04_rate_asymmetry",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/04_rate_asymmetry.pdf"
+      }
+     ]
+    },
+    {
+     "label": "cavity_schwarzschild_rates/source_audit",
+     "k": "cavity_schwarzschild_rates/source_audit 2211.03512v2 2607.03749v2",
+     "files": [
+      {
+       "name": "2211.03512v2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/source_audit/2211.03512v2.pdf"
+      },
+      {
+       "name": "2607.03749v2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/cavity_schwarzschild_rates/source_audit/2607.03749v2.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Topic folder",
+     "k": "Topic folder Kubiznak_Mann_PV_criticality",
+     "files": [
+      {
+       "name": "Kubiznak_Mann_PV_criticality",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/Kubiznak_Mann_PV_criticality.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "黑洞阴影与相变探针",
+   "name": "黑洞阴影与相变探针",
+   "desc": "黑洞阴影、圆轨道和热力学相变探针研究，并保存 EHT 观测资料。",
+   "overview": {
+    "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/%E6%80%BB%E8%A7%88-%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/",
+    "title": "黑洞阴影与相变探针",
+    "k": "黑洞阴影与相变探针 黑洞阴影、圆轨道和热力学相变探针研究，并保存 EHT 观测资料。 总览 Overview"
+   },
+   "n_notes": 6,
+   "n_papers": 3,
+   "n_standalone": 1,
+   "n_attach": 10,
+   "idw": 4.8,
+   "notes": [
+    {
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/%E5%A4%87%E6%B3%A8-EHT%E8%A7%82%E6%B5%8B%E4%B8%8EKerr%E9%98%B4%E5%BD%B1%E5%BD%A2%E7%8A%B6/",
+     "title": "EHT 观测与 Kerr 阴影形状的关系（任务 2 核实）",
+     "full": "备注：EHT 观测与 Kerr 阴影形状的关系（任务 2 核实）",
+     "kind": "Notes",
+     "k": "备注：EHT 观测与 Kerr 阴影形状的关系（任务 2 核实） 备注-EHT观测与Kerr阴影形状 备注 Notes"
+    }
+   ],
+   "papers": [
+    {
+     "id": "2604.04441",
+     "disp": "2604.04441",
+     "ver": "v1",
+     "title": "引力量与热力学量的对应关系",
+     "en": "Gravity/thermodynamics correspondence via black hole shadows",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2604.04441v1/%E5%A4%87%E6%B3%A8-%E4%B8%B4%E7%95%8C%E6%8C%87%E6%95%B0%E4%B8%8E%E5%B9%B3%E5%9D%87%E5%9C%BA%E6%99%AE%E9%80%82%E7%B1%BB/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：临界指数与平均场普适类（任务 4 解释）",
+     "links": [
+      {
+       "label": "Notes 1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2604.04441v1/%E5%A4%87%E6%B3%A8-%E4%B8%B4%E7%95%8C%E6%8C%87%E6%95%B0%E4%B8%8E%E5%B9%B3%E5%9D%87%E5%9C%BA%E6%99%AE%E9%80%82%E7%B1%BB/",
+       "full": "备注：临界指数与平均场普适类（任务 4 解释）"
+      },
+      {
+       "label": "Notes 2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2604.04441v1/%E5%A4%87%E6%B3%A8-%E5%BC%95%E5%8A%9B%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%AF%B9%E5%BA%94/",
+       "full": "备注：引力量与热力学量的对应关系（任务 3 解释）"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2604.04441v1/2604.04441v1.pdf",
+     "k": "2604.04441 2604.04441 2604.04441v1 备注 Notes 备注：临界指数与平均场普适类（任务 4 解释） 备注-临界指数与平均场普适类 备注 Notes 备注：引力量与热力学量的对应关系（任务 3 解释） 备注-引力热力学对应"
+    },
+    {
+     "id": "2601.15612",
+     "disp": "2601.15612",
+     "ver": "v1",
+     "title": "尖点阴影的引力等面积定律与临界现象",
+     "en": "Gravitational equal-area law and critical phenomena of cuspy black hole shadow",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2601.15612v1/%E5%A4%87%E6%B3%A8-%E5%89%8D%E4%BD%9C%E8%AE%BA%E6%96%87/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：前作论文 arXiv:2601.15612",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2601.15612v1/%E5%A4%87%E6%B3%A8-%E5%89%8D%E4%BD%9C%E8%AE%BA%E6%96%87/",
+       "full": "备注：前作论文 arXiv:2601.15612"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2601.15612v1/2601.15612.pdf",
+     "k": "2601.15612 2601.15612 2601.15612v1 备注 Notes 备注：前作论文 arXiv:2601.15612 备注-前作论文"
+    },
+    {
+     "id": "2512.17642",
+     "disp": "2512.17642",
+     "ver": "v1",
+     "title": "再审视圆轨道作为黑洞相变探针",
+     "en": "Revisiting particle circular orbits as probes of black hole phase transitions",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2512.17642v1/%E5%A4%87%E6%B3%A8-%E5%9C%86%E8%BD%A8%E9%81%93%E4%BD%9C%E4%B8%BA%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "备注：圆轨道作为黑洞相变探针的再审视",
+     "links": [
+      {
+       "label": "Notes",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2512.17642v1/%E5%A4%87%E6%B3%A8-%E5%9C%86%E8%BD%A8%E9%81%93%E4%BD%9C%E4%B8%BA%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/",
+       "full": "备注：圆轨道作为黑洞相变探针的再审视"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/arXiv-2512.17642v1/2512.17642v1.pdf",
+     "k": "2512.17642 2512.17642 2512.17642v1 备注 Notes 备注：圆轨道作为黑洞相变探针的再审视 备注-圆轨道作为相变探针"
+    }
+   ],
+   "attach": [
+    {
+     "label": "EHT-观测资料",
+     "k": "EHT-观测资料 M87_EHT_2019 SgrA_EHT_2022",
+     "files": [
+      {
+       "name": "M87_EHT_2019",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/M87_EHT_2019.pdf"
+      },
+      {
+       "name": "SgrA_EHT_2022",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/SgrA_EHT_2022.pdf"
+      }
+     ]
+    },
+    {
+     "label": "EHT-观测资料/Figs",
+     "k": "EHT-观测资料/Figs Globe_1 Globe_2 Paper1_Constraints_Hatched-crop SgrA_shadow_image bestbet_imgs_v4_normalized-crop eht_only_violin paper1_sample_optionE paper1_take1_snr1M",
+     "files": [
+      {
+       "name": "Globe_1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/Globe_1.pdf"
+      },
+      {
+       "name": "Globe_2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/Globe_2.pdf"
+      },
+      {
+       "name": "Paper1_Constraints_Hatched-crop",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/Paper1_Constraints_Hatched-crop.pdf"
+      },
+      {
+       "name": "SgrA_shadow_image",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/SgrA_shadow_image.pdf"
+      },
+      {
+       "name": "bestbet_imgs_v4_normalized-crop",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/bestbet_imgs_v4_normalized-crop.pdf"
+      },
+      {
+       "name": "eht_only_violin",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/eht_only_violin.pdf"
+      },
+      {
+       "name": "paper1_sample_optionE",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/paper1_sample_optionE.pdf"
+      },
+      {
+       "name": "paper1_take1_snr1M",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E9%98%B4%E5%BD%B1%E4%B8%8E%E7%9B%B8%E5%8F%98%E6%8E%A2%E9%92%88/EHT-%E8%A7%82%E6%B5%8B%E8%B5%84%E6%96%99/Figs/paper1_take1_snr1M.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": {
+  "n_notes": 4,
+  "notes": [
+   {
+    "url": "/notes/Hello/",
+    "title": "Hello",
+    "full": "Hello",
+    "kind": "",
+    "k": "Hello Hello 笔记"
+   },
+   {
+    "url": "/notes/vibecoding%E7%BB%8F%E9%AA%8C/Obsidian%20%E5%A4%9A%E8%AE%BE%E5%A4%87%20Git%20%E5%90%8C%E6%AD%A5/",
+    "title": "Obsidian 多设备 Git 同步",
+    "full": "Obsidian 多设备 Git 同步",
+    "kind": "",
+    "k": "Obsidian 多设备 Git 同步 Obsidian 多设备 Git 同步 笔记"
+   },
+   {
+    "group": "测试子目录",
+    "notes": [
+     {
+      "url": "/notes/%E6%B5%8B%E8%AF%95%E5%AD%90%E7%9B%AE%E5%BD%95/%E5%90%8C%E7%BA%A7%E7%AC%94%E8%AE%B0/",
+      "title": "同级笔记",
+      "full": "同级笔记",
+      "kind": "",
+      "k": "同级笔记 同级笔记 笔记"
+     },
+     {
+      "url": "/notes/%E6%B5%8B%E8%AF%95%E5%AD%90%E7%9B%AE%E5%BD%95/%E5%AD%90%E7%AC%94%E8%AE%B0/",
+      "title": "子笔记",
+      "full": "子笔记",
+      "kind": "",
+      "k": "子笔记 子笔记 笔记"
+     }
+    ]
+   }
+  ]
+ }
+}

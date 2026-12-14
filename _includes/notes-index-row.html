@@ -1,0 +1,6 @@
+{% comment %}
+  /notes/ 索引页里的一行笔记（_pages/notes.html 调用）。
+  传入：include.n    —— _data/notes_index.json 里的一条笔记 {url, title, full, kind, k}
+        include.hint —— 可选，行尾的灰色说明
+  没有类型的笔记（kind 为空串）留一个看不见的占位标签，让标题仍然对齐。
+{% endcomment %}<li data-ni-item data-k="{{ include.n.k | escape }}"><a class="ni-row" data-ni-primary href="{{ base_path }}{{ include.n.url }}" title="{{ include.n.full | escape }}">{% if include.n.kind == "" %}<span class="ni-kind ni-kind--none" aria-hidden="true"></span>{% else %}<span class="ni-kind">{{ include.n.kind | escape }}</span>{% endif %}<span class="ni-title" data-hl>{{ include.n.title | escape }}</span>{% if include.hint %}<span class="ni-row__hint">{{ include.hint }}</span>{% endif %}</a></li>

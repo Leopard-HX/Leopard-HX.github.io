@@ -39,9 +39,15 @@
 
 {% endif %}
 
-{% if page.is_note or page.pdf_links %}
+{% if page.is_note %}
 <!-- PDF 支持：把 ![[文件.pdf]] 变成内嵌阅读器，并给 PDF 链接补「新标签打开 / 下载」。
      渐进增强 —— 脚本没加载时链接照样能点开。
-     笔记页（page.is_note）和笔记索引页（page.pdf_links，见 _pages/notes.html）都加载。 -->
+     只在笔记页（page.is_note）加载；/notes/ 索引页的 PDF 链接直接在新标签打开，不需要它。 -->
 <script defer src="{{ base_path }}/assets/js/pdf-notes.js"></script>
+{% endif %}
+
+{% if page.notes_index %}
+<!-- /notes/ 索引页（_pages/notes.html）：搜索、主题跳转、记住展开状态。
+     渐进增强 —— 脚本没加载时目录照常可用（搜索框会被 CSS 隐藏）。 -->
+<script defer src="{{ base_path }}/assets/js/notes-index.js"></script>
 {% endif %}

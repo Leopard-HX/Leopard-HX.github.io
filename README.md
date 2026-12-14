@@ -49,7 +49,7 @@ GitHub Pages 默认启用了（且无法关闭）这几个插件：
 - `jekyll-relative-links` —— 自动把相对 `.md` 链接改写掉
 
 所以笔记原样丢进 `notes/` 就能渲染，`_config.yml` 里只给 `notes` 目录配了一组 `defaults`
-（`layout: single` / 关掉侧栏 / 打上 `is_note: true` 标签供索引页筛选）。
+（`layout: single` / 关掉侧栏 / 打上 `is_note: true` 标签，供 `head.html` 只在笔记页加载公式和 PDF 脚本）。
 
 `scripts/convert-wikilinks.sh` 只负责 Jekyll 不会做的几件事：
 
@@ -81,9 +81,7 @@ PDF 直接丢在笔记旁边就行，然后在笔记里按下面的写法引用�
 - 实现：脚本把 `![[论文.pdf]]` 写成 `<a class="pdf-embed" data-pdf-height="620" href="…">`（行内 HTML，
   kramdown 的 GFM 解析器会原样透传），再由 `assets/js/pdf-notes.js` 在浏览器里升级成 `.pdf-card` 卡片，
   样式在 `_sass/layout/_pdf.scss`。脚本是渐进增强的，没加载时链接照样能点。
-- `/notes/` 索引页（`_pages/notes.html`，靠 front matter 的 `pdf_links: true` 也加载同一个脚本）
-  会把 PDF 和同目录的笔记列在一起，条目末尾带一个「PDF」小徽标；只放 PDF、没有笔记的文件夹
-  （例如 `参考论文/`）同样会出现，文件夹徽标里的数字也是「笔记 + PDF」的总数。
+- `/notes/` 索引页不加载这个脚本：论文行的「PDF」标签和「Attachments」里的 PDF 直接在新标签打开。
 
 ### 笔记里的图片
 
@@ -103,11 +101,26 @@ PDF 直接丢在笔记旁边就行，然后在笔记里按下面的写法引用�
   围栏代码块（``` / ~~~）里的一律不动。
 - 图片必须在上面的 rsync 白名单里才会真的同步过去（见「几个注意点」）。
 
-### 索引页的分组
+### 索引页
 
-`/notes/` 会按 `Notes/` 里的子文件夹分组显示（文件夹标题 + 里面的笔记，根目录的笔记直接列在最上面）。
-分组依据是 front matter 里的 `folder`，由脚本自动写入（根目录的笔记是空串）；你可以在笔记里
-自己写 `folder: "自定义分组名"` 覆盖它，脚本不会动用户自己写的值。
+`/notes/`（`_pages/notes.html`）的数据由 `scripts/build-notes-index.py` 生成到 `_data/notes_index.json`。
+同步工作流在 `convert-wikilinks.sh` 之后自动运行它（带 `--vault .vault`，从论文目录的 LaTeXML HTML 补英文题名），
+Liquid 模板只负责渲染；交互在 `assets/js/notes-index.js`，样式在 `_sass/layout/_notes.scss`。
+
+- **主题**：研究目录（含 `<主题>/总览-*.md` 的那个顶级文件夹）下的每个子文件夹，默认收起。
+  标题行显示简介（总览正文第一句）和论文 / 笔记数，展开后第一项是「Read overview」。
+- **论文**：主题里的每个 `arXiv-<编号>v<版本>/` 目录显示成一行：编号（链到 arXiv）、中文短题、英文原题，
+  以及 Notes / Translation / Summary / Review / PDF 等入口。中文短题优先取总览表格「主题与笔记」列的链接文字
+  或「### … `arXiv-编号` — 描述」小节标题；英文原题取笔记里的「标题：」行、总览表格，或 LaTeXML HTML 的 `<title>`。
+- **其余笔记**按文件名前缀打类型标签：`备注-` Notes、`计算-`/`验证计算-`/`结果-` Calc、`调研-`/`调查报告-` Survey、
+  `课程报告-` Report、`讲稿-` Lecture、`导读-`/`解读-` Guide；同一子文件夹里有两篇以上时显示成一个小分组。
+- **附件**：插图、参考文献等其余 PDF 收进主题末尾默认收起的「Attachments」；名字以「备份」开头的目录不列出。
+- 研究目录根部的笔记（问答记录）放在主题上方；其它顶级文件夹和根目录笔记归入最后的「Other」。
+- 顶部搜索框匹配标题、英文原题和 arXiv 编号（`/` 聚焦、Enter 打开第一条、Esc 清除）；
+  展开 / 收起状态记在浏览器里。没有 JS 时目录照常可用。
+
+分组按目录结构自动算，不再读 front matter 的 `folder`。主题顺序、显示名、简介，以及单篇论文的
+中文短题 / 英文原题，都可以在 `_data/notes_folders.yml` 里覆盖。
 
 不同文件夹里的**同名笔记**会触发 `::warning::`，因为 `[[链接]]` 只能解析到按路径排序最靠前的那个。
 
