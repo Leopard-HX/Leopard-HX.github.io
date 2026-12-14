@@ -1,8 +1,8 @@
 {
  "counts": {
   "topics": 6,
-  "papers": 30,
-  "notes": 56
+  "papers": 31,
+  "notes": 58
  },
  "cross": [
   {
@@ -686,16 +686,16 @@
   {
    "dir": "黑洞相变动力学",
    "name": "黑洞相变动力学",
-   "desc": "黑洞相变速率、平均首通时间、自由能景观和系综平均研究，并保存腔壁热力学的独立推导与计算。",
+   "desc": "黑洞相变速率、平均首通时间、自由能景观、系综平均和超临界交叉研究，并保存腔壁热力学的独立推导与计算。",
    "overview": {
     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/%E6%80%BB%E8%A7%88-%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/",
     "title": "黑洞相变动力学",
-    "k": "黑洞相变动力学 黑洞相变速率、平均首通时间、自由能景观和系综平均研究，并保存腔壁热力学的独立推导与计算。 总览 Overview"
+    "k": "黑洞相变动力学 黑洞相变速率、平均首通时间、自由能景观、系综平均和超临界交叉研究，并保存腔壁热力学的独立推导与计算。 总览 Overview"
    },
-   "n_notes": 14,
-   "n_papers": 6,
+   "n_notes": 16,
+   "n_papers": 7,
    "n_standalone": 4,
-   "n_attach": 27,
+   "n_attach": 45,
    "idw": 4.8,
    "notes": [
     {
@@ -782,6 +782,31 @@
      ],
      "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2607.03749v2/2607.03749v2.pdf",
      "k": "2607.03749 2607.03749 2607.03749v2 备注 Notes 备注：arXiv:2607.03749 — Holographic heat engines for Schwarzschild black holes 备注-全息热机 总结 Summary 总结：Schwarzschild 黑洞的全息热机 总结-全息热机-Schwarzschild黑洞 审稿 Review 审稿 / 校对报告：arXiv:2607.03749v2 — Holographic heat engines for Schwarzschild black holes 审稿-全息热机-问题清单 审稿 Review 《Holographic heat engines for Schwarzschild black holes》独立审稿复核 审稿意见-独立复核"
+    },
+    {
+     "id": "2606.30233",
+     "disp": "2606.30233",
+     "ver": "v1",
+     "title": "Euler–Heisenberg 黑洞的复相结构与 Widom 线",
+     "en": "Complex Phase Structure and Widom line for Euler Heisenberg black holes",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/%E8%A7%A3%E8%AF%BB-Euler%E2%80%93Heisenberg%E9%BB%91%E6%B4%9E%E7%9A%84%E4%B8%B4%E7%95%8C%E7%82%B9%E4%B8%8EWidom%E7%BA%BF/",
+     "main_pdf": false,
+     "ext": false,
+     "full": "Euler–Heisenberg 黑洞的临界点与 Widom 线",
+     "links": [
+      {
+       "label": "Guide",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/%E8%A7%A3%E8%AF%BB-Euler%E2%80%93Heisenberg%E9%BB%91%E6%B4%9E%E7%9A%84%E4%B8%B4%E7%95%8C%E7%82%B9%E4%B8%8EWidom%E7%BA%BF/",
+       "full": "Euler–Heisenberg 黑洞的临界点与 Widom 线"
+      },
+      {
+       "label": "Translation",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/%E8%AF%91%E6%96%87-Euler%E2%80%93Heisenberg%E9%BB%91%E6%B4%9E%E7%9A%84%E5%A4%8D%E7%9B%B8%E7%BB%93%E6%9E%84%E4%B8%8EWidom%E7%BA%BF/",
+       "full": "Euler–Heisenberg 黑洞的复相结构与 Widom 线"
+      }
+     ],
+     "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/2606.30233v1.pdf",
+     "k": "2606.30233 2606.30233 2606.30233v1 导读 Guide Euler–Heisenberg 黑洞的临界点与 Widom 线 解读-Euler–Heisenberg黑洞的临界点与Widom线 译文 Translation Euler–Heisenberg 黑洞的复相结构与 Widom 线 译文-Euler–Heisenberg黑洞的复相结构与Widom线"
     },
     {
      "id": "2604.25791",
@@ -929,6 +954,90 @@
       {
        "name": "Liu-Wang-RNAdS-2109.14319v5",
        "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/Liu-Wang-RNAdS-2109.14319v5.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2606.30233 · TeX",
+     "k": "2606.30233 · TeX complex_double complex_mult f_t_four_phase f_t_multi_c ly_merged merg_q merg_r no_crit_ly one_crit_LY one_crit_complex p_t_widom sp_heat sp_heat_mult sp_heat_one_crit t_r_one_crit temp two_cric_ly",
+     "files": [
+      {
+       "name": "complex_double",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/complex_double.pdf"
+      },
+      {
+       "name": "complex_mult",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/complex_mult.pdf"
+      },
+      {
+       "name": "f_t_four_phase",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/f_t_four_phase.pdf"
+      },
+      {
+       "name": "f_t_multi_c",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/f_t_multi_c.pdf"
+      },
+      {
+       "name": "ly_merged",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/ly_merged.pdf"
+      },
+      {
+       "name": "merg_q",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/merg_q.pdf"
+      },
+      {
+       "name": "merg_r",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/merg_r.pdf"
+      },
+      {
+       "name": "no_crit_ly",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/no_crit_ly.pdf"
+      },
+      {
+       "name": "one_crit_LY",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/one_crit_LY.pdf"
+      },
+      {
+       "name": "one_crit_complex",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/one_crit_complex.pdf"
+      },
+      {
+       "name": "p_t_widom",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/p_t_widom.pdf"
+      },
+      {
+       "name": "sp_heat",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/sp_heat.pdf"
+      },
+      {
+       "name": "sp_heat_mult",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/sp_heat_mult.pdf"
+      },
+      {
+       "name": "sp_heat_one_crit",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/sp_heat_one_crit.pdf"
+      },
+      {
+       "name": "t_r_one_crit",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/t_r_one_crit.pdf"
+      },
+      {
+       "name": "temp",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/temp.pdf"
+      },
+      {
+       "name": "two_cric_ly",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/TeX/two_cric_ly.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2606.30233 · references",
+     "k": "2606.30233 · references EPJC-86-1146",
+     "files": [
+      {
+       "name": "EPJC-86-1146",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2606.30233v1/EPJC-86-1146.pdf"
       }
      ]
     },
