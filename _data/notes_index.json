@@ -2,7 +2,7 @@
  "counts": {
   "topics": 6,
   "papers": 31,
-  "notes": 58
+  "notes": 59
  },
  "cross": [
   {
@@ -692,10 +692,10 @@
     "title": "黑洞相变动力学",
     "k": "黑洞相变动力学 黑洞相变速率、平均首通时间、自由能景观、系综平均和超临界交叉研究，并保存腔壁热力学的独立推导与计算。 总览 Overview"
    },
-   "n_notes": 16,
+   "n_notes": 17,
    "n_papers": 7,
    "n_standalone": 4,
-   "n_attach": 45,
+   "n_attach": 87,
    "idw": 4.8,
    "notes": [
     {
@@ -834,24 +834,29 @@
      "ver": "v1",
      "title": "黑洞相变的临界慢化与超临界区的动力学交叉",
      "en": "Critical slowing down of black hole phase transition and kinetic crossover in supercritical regime",
-     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%BE%81%E5%80%BC%E7%9A%84%E7%89%A9%E7%90%86%E5%90%AB%E4%B9%89/",
+     "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%BB%8E%E8%87%AA%E7%94%B1%E8%83%BD%E6%9B%B2%E7%8E%87%E5%88%B0%E5%BC%9B%E8%B1%AB%E8%B0%B1%E4%B8%8EWidom%E7%BA%BF/",
      "main_pdf": false,
      "ext": false,
-     "full": "黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？",
+     "full": "黑洞相变为何慢下来？从自由能曲率到弛豫谱与 Widom 线",
      "links": [
       {
        "label": "Guide",
-       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%BE%81%E5%80%BC%E7%9A%84%E7%89%A9%E7%90%86%E5%90%AB%E4%B9%89/",
-       "full": "黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？"
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%A7%A3%E8%AF%BB-%E4%BB%8E%E8%87%AA%E7%94%B1%E8%83%BD%E6%9B%B2%E7%8E%87%E5%88%B0%E5%BC%9B%E8%B1%AB%E8%B0%B1%E4%B8%8EWidom%E7%BA%BF/",
+       "full": "黑洞相变为何慢下来？从自由能曲率到弛豫谱与 Widom 线"
       },
       {
        "label": "Translation",
-       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%AF%91%E6%96%87-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E8%B6%85%E4%B8%B4%E7%95%8C%E5%8A%A8%E5%8A%9B%E5%AD%A6%E4%BA%A4%E5%8F%89/",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E8%AF%91%E6%96%87-%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E7%9A%84%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E8%B6%85%E4%B8%B4%E7%95%8C%E5%8C%BA%E7%9A%84%E5%8A%A8%E5%8A%9B%E5%AD%A6%E4%BA%A4%E5%8F%89/",
        "full": "黑洞相变的临界慢化与超临界区的动力学交叉"
+      },
+      {
+       "label": "笔记",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E6%97%A7-%E8%A7%A3%E8%AF%BB-%E4%B8%B4%E7%95%8C%E6%85%A2%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%BE%81%E5%80%BC%E7%9A%84%E7%89%A9%E7%90%86%E5%90%AB%E4%B9%89/",
+       "full": "黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？"
       }
      ],
      "pdf": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/2505.24148v1.pdf",
-     "k": "2505.24148 2505.24148 2505.24148v1 导读 Guide 黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？ 解读-临界慢化与本征值的物理含义 译文 Translation 黑洞相变的临界慢化与超临界区的动力学交叉 译文-临界慢化与超临界动力学交叉"
+     "k": "2505.24148 2505.24148 2505.24148v1 导读 Guide 黑洞相变为何慢下来？从自由能曲率到弛豫谱与 Widom 线 解读-从自由能曲率到弛豫谱与Widom线 译文 Translation 黑洞相变的临界慢化与超临界区的动力学交叉 译文-黑洞相变的临界慢化与超临界区的动力学交叉 笔记 黑洞相变中的临界慢化：Fokker–Planck 本征值表示什么？ 旧-解读-临界慢化与本征值的物理含义"
     },
     {
      "id": "2211.03512",
@@ -954,6 +959,216 @@
       {
        "name": "Liu-Wang-RNAdS-2109.14319v5",
        "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/Liu-Wang-RNAdS-2109.14319v5.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-1205.0559v2",
+     "k": "2505.24148 · 参考文献/arXiv-1205.0559v2 1205.0559v2",
+     "files": [
+      {
+       "name": "1205.0559v2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-1205.0559v2/1205.0559v2.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2008.00495v2",
+     "k": "2505.24148 · 参考文献/arXiv-2008.00495v2 2008.00495v2",
+     "files": [
+      {
+       "name": "2008.00495v2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/2008.00495v2.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2008.00495v2/TeX",
+     "k": "2505.24148 · 参考文献/arXiv-2008.00495v2/TeX BarrierHeight CompareFPTlts CompareFPTstl FPTdistributionLTST286 FPTdistributionLTST298 FPTdistributionLTST310 FPTdistributionLTST320 FPTdistributionSTLT286 FPTdistributionSTLT307 FPTdistributionSTLT328 FPTdistributionSTLT352 Fluclts Flucstl GPlot-diffT MFPT2lts MFPT2stl MFPTlts MFPTstl RelFluclts RelFlucstl TemPlot1 TemPlot2 phasediagram rhoplotlts rhoplotstl",
+     "files": [
+      {
+       "name": "BarrierHeight",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/BarrierHeight.pdf"
+      },
+      {
+       "name": "CompareFPTlts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/CompareFPTlts.pdf"
+      },
+      {
+       "name": "CompareFPTstl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/CompareFPTstl.pdf"
+      },
+      {
+       "name": "FPTdistributionLTST286",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionLTST286.pdf"
+      },
+      {
+       "name": "FPTdistributionLTST298",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionLTST298.pdf"
+      },
+      {
+       "name": "FPTdistributionLTST310",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionLTST310.pdf"
+      },
+      {
+       "name": "FPTdistributionLTST320",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionLTST320.pdf"
+      },
+      {
+       "name": "FPTdistributionSTLT286",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionSTLT286.pdf"
+      },
+      {
+       "name": "FPTdistributionSTLT307",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionSTLT307.pdf"
+      },
+      {
+       "name": "FPTdistributionSTLT328",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionSTLT328.pdf"
+      },
+      {
+       "name": "FPTdistributionSTLT352",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/FPTdistributionSTLT352.pdf"
+      },
+      {
+       "name": "Fluclts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/Fluclts.pdf"
+      },
+      {
+       "name": "Flucstl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/Flucstl.pdf"
+      },
+      {
+       "name": "GPlot-diffT",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/GPlot-diffT.pdf"
+      },
+      {
+       "name": "MFPT2lts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/MFPT2lts.pdf"
+      },
+      {
+       "name": "MFPT2stl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/MFPT2stl.pdf"
+      },
+      {
+       "name": "MFPTlts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/MFPTlts.pdf"
+      },
+      {
+       "name": "MFPTstl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/MFPTstl.pdf"
+      },
+      {
+       "name": "RelFluclts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/RelFluclts.pdf"
+      },
+      {
+       "name": "RelFlucstl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/RelFlucstl.pdf"
+      },
+      {
+       "name": "TemPlot1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/TemPlot1.pdf"
+      },
+      {
+       "name": "TemPlot2",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/TemPlot2.pdf"
+      },
+      {
+       "name": "phasediagram",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/phasediagram.pdf"
+      },
+      {
+       "name": "rhoplotlts",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/rhoplotlts.pdf"
+      },
+      {
+       "name": "rhoplotstl",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2008.00495v2/TeX/rhoplotstl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2102.09439v1",
+     "k": "2505.24148 · 参考文献/arXiv-2102.09439v1 2102.09439v1",
+     "files": [
+      {
+       "name": "2102.09439v1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/2102.09439v1.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2102.09439v1/TeX",
+     "k": "2505.24148 · 参考文献/arXiv-2102.09439v1/TeX Fluc_6over10Pc Fluc_8over10Pc Fluc_Q1 Fluc_Q11 Fluc_Q115 Fluc_vs_zeta GPlot_diffT Gplot MFPT_diffP MFPT_diffQ MFPT_vs_zeta",
+     "files": [
+      {
+       "name": "Fluc_6over10Pc",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_6over10Pc.pdf"
+      },
+      {
+       "name": "Fluc_8over10Pc",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_8over10Pc.pdf"
+      },
+      {
+       "name": "Fluc_Q1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_Q1.pdf"
+      },
+      {
+       "name": "Fluc_Q11",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_Q11.pdf"
+      },
+      {
+       "name": "Fluc_Q115",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_Q115.pdf"
+      },
+      {
+       "name": "Fluc_vs_zeta",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Fluc_vs_zeta.pdf"
+      },
+      {
+       "name": "GPlot_diffT",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/GPlot_diffT.pdf"
+      },
+      {
+       "name": "Gplot",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/Gplot.pdf"
+      },
+      {
+       "name": "MFPT_diffP",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/MFPT_diffP.pdf"
+      },
+      {
+       "name": "MFPT_diffQ",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/MFPT_diffQ.pdf"
+      },
+      {
+       "name": "MFPT_vs_zeta",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2102.09439v1/TeX/MFPT_vs_zeta.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2206.02623v1",
+     "k": "2505.24148 · 参考文献/arXiv-2206.02623v1 2206.02623v1",
+     "files": [
+      {
+       "name": "2206.02623v1",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2206.02623v1/2206.02623v1.pdf"
+      }
+     ]
+    },
+    {
+     "label": "2505.24148 · 参考文献/arXiv-2206.02623v1/TeX",
+     "k": "2505.24148 · 参考文献/arXiv-2206.02623v1/TeX F_vs_r_HP T_vs_r_HP",
+     "files": [
+      {
+       "name": "F_vs_r_HP",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2206.02623v1/TeX/F_vs_r_HP.pdf"
+      },
+      {
+       "name": "T_vs_r_HP",
+       "url": "/notes/%E6%96%87%E7%AB%A0%E6%95%B4%E7%90%86/%E9%BB%91%E6%B4%9E%E7%9B%B8%E5%8F%98%E5%8A%A8%E5%8A%9B%E5%AD%A6/arXiv-2505.24148v1/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE/arXiv-2206.02623v1/TeX/T_vs_r_HP.pdf"
       }
      ]
     },
